@@ -1,0 +1,7 @@
+# What this app needs when it runs on Streamlit's hosting: the course's packages without the notebook tools.
+# The hosting service reads this file because it sits next to app.py. Your Codespace has everything installed already.
+openai>=1.99
+python-dotenv>=1.0
+requests>=2.31
+pandas>=2.2
+streamlit>=1.40

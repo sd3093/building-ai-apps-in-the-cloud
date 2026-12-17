@@ -3,6 +3,7 @@
 .env.*
 !.env.example
 class-settings*.txt
+.streamlit/secrets.toml
 
 # Python and Jupyter
 __pycache__/

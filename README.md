@@ -78,7 +78,15 @@ Each session folder holds:
 | `data/` | The data the notebook reads. Session data is invented |
 | `README.md` | One page: what you build, the key concepts, what you need |
 
-Sessions 6 to 20 and Projects 1 to 3 arrive later in the course. When your instructor says they are out, run `python -m bootcamp update` in the terminal. It adds them and leaves your own work as it is.
+Sessions 6 to 20 and Projects 1 and 2 arrive later in the course. When your instructor says they are out, run `python -m bootcamp update` in the terminal. It adds them and leaves your own work as it is.
+
+## The projects
+
+| Project | You build | Starts in |
+|---|---|---|
+| `projects/3` | A policy assistant: answers from two real government guides, with sources and a scorecard | Session 19 |
+
+Each project has five pieces for you to write, a brief in its `README.md`, and `check_project.py`, which tells you which pieces are done.
 
 ## Requests per minute
 
@@ -92,4 +100,5 @@ Sessions 3, 5, 6, 7 and 8 each include one larger run, of twelve to fifty reques
 .devcontainer/    the Codespace definition
 bootcamp/         the shared helper: from bootcamp import ask
 sessions/01 … 05  one folder per session
+projects/3        project starters
 ```
