@@ -267,7 +267,7 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 
 ### Session 16: Azure AI Search
 
-**You build:** your own search index, holding the full library and scored on forty test questions.
+**You build:** a search over the full library on a real search service, run four ways and measured on forty test questions.
 
 - A search service, its indexes and their fields
 - Keyword search (BM25), vector search and hybrid search
@@ -277,24 +277,23 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 
 **Python:** a list of records, a loop over two lists, a grouped table\
 **Azure:** Azure AI Search, text-embedding-3-small\
-**Your turn:** compare the search methods on a question of your own\
-**Before class:** add the search settings your instructor sends you
+**Your turn:** compare the search methods on a question of your own
 
 ## Week 9: Answers from documents
 
 ### Session 17: Ingestion: reading and chunking
 
-**You build:** an ingestion pipeline that reads documents, cuts them into pieces and updates the index when a document changes.
+**You build:** a fair comparison of different ways to cut a library into searchable pieces, and a clear picture of how documents get into an index.
 
 - Reading documents: text and layout
 - Chunks, size and overlap
 - Three ways to cut a library, compared fairly
 - Keeping each piece's heading
-- Updating an index
+- The ingestion pipeline, and what happens when a document changes
 
-**Python:** slicing lists, a dictionary of lists, a script with one argument\
+**Python:** slicing lists, a dictionary of lists\
 **Azure:** Document Intelligence, Azure AI Search, text-embedding-3-small\
-**Your turn:** test a chunk size of your own
+**Your turn:** pick the cut you would use, and back it with the numbers
 
 ### Session 18: Answers with sources
 
@@ -314,7 +313,7 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 
 ### Session 19: The policy assistant
 
-**You build:** the first version of your capstone: two real government guides in your index, and a baseline scorecard to beat. **Project 3 starts here.**
+**You build:** the first version of your capstone: an assistant that answers from two real government guides, and a baseline scorecard to beat. **Project 3 starts here.**
 
 - Working with real documents
 - Taking a baseline before you change anything
@@ -363,9 +362,9 @@ Each project gives you a working starter with five weak pieces to improve, a bri
 
 ### Project 3: Policy assistant (capstone)
 
-*Starts in Session 19, presented in Session 20.* Build an assistant that answers from two real government guides, 181 pages in all. It cites the page, says so when the guides do not hold the answer, and comes with a scorecard. You can use your own documents instead.
+*Starts in Session 19, presented in Session 20.* Build an assistant that answers from two real government guides, 181 pages in all. It cites the page, says so when the guides do not hold the answer, and comes with a scorecard.
 
-- **You write:** the chunking, the retrieval, the grounded prompt, fifteen test questions, the checks
+- **You write:** the choice of chunking, the retrieval, the grounded prompt, fifteen test questions, the checks
 - **Done when:** all five pieces pass, your scorecard runs on your own questions, you can explain one failure, and the app answers one question and declines another
 - **Optional:** put the app on the web, so someone else can try it
 
