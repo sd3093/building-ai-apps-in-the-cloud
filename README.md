@@ -61,6 +61,8 @@ Your settings are saved in a file named `.env` at the top of the course folder. 
 
 ## The sessions
 
+[SYLLABUS.md](SYLLABUS.md) has the dates and what each session covers.
+
 | Session | You build |
 |---|---|
 | 1 | A summarizer that turns any long text into three bullet points, with a cost for every call |
