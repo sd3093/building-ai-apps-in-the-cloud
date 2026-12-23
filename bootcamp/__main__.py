@@ -32,9 +32,9 @@ def later(found: dict) -> None:
         return
     try:
         from bootcamp import search
-        info, mine = search.service_info(), search.index_name()
-        print(f"Search        {urlsplit(found['AZURE_SEARCH_ENDPOINT']).netloc} answers. Your index {mine} "
-              + ("exists" if mine in info["indexes"] else "does not exist yet: Session 16 creates it"))
+        name = search.index_name()
+        print(f"Search        {urlsplit(found['AZURE_SEARCH_ENDPOINT']).netloc} answers. "
+              f"The index {name} holds {search.count():,} records")
     except Exception as error:
         print(f"Search        NOT READY: {error}")
 

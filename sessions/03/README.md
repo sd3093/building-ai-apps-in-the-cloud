@@ -6,9 +6,9 @@ You turn last session's triage into `triage.py`, a script that takes a file of c
 |---|---|
 | `deck.pptx` | The concept deck |
 | `lesson.ipynb` | The notebook: nine steps from one raw request to a report on 500 complaints |
-| `triage.py` | The script: a CSV of complaints in, a results file and a report out |
+| `triage.py` | The script, in four short parts: read the complaints, triage them ten at a time, save the results, report |
 | `data/complaints_500.csv` | 500 labelled complaints, some in Spanish |
-| `data/model_results_500.csv` | The model's answers for all 500. Step 8 makes it the first time it runs |
+| `data/model_results_500.csv` | The model's answers for all 500 complaints, so step 8 makes no calls |
 
 ## Key concepts
 
@@ -18,7 +18,7 @@ You turn last session's triage into `triage.py`, a script that takes a file of c
 4. Why results are cached
 5. Notebooks against scripts
 
-Python you use today: JSON, files, `try` / `except`, running a script from the terminal.
+Python you use today: a web request, JSON, files, `try` / `except`, running a script from the terminal.
 
 ## Before you start
 

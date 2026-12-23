@@ -7,7 +7,9 @@ To check your connection, run this in the terminal:
 
     python -m bootcamp
 
-Session 3 opens this file and reads it line by line.
+You do not need to read this file. Session 3 builds, in the notebook, the same web request that ask() sends;
+the rest of this file adds conveniences around that request: waiting when the model is busy, plain-English errors,
+a cache, and the cost of each call.
 """
 from __future__ import annotations
 
@@ -17,6 +19,7 @@ import json
 import mimetypes
 import os
 import time
+import typing
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -194,6 +197,7 @@ def _filter_reason(error: Exception) -> str:
 
 
 RATE_LIMIT_PAUSE = 20      # seconds to wait when Azure reports the limit without saying how long to wait
+RATE_LIMIT_STEP = 5        # each further wait at the limit lasts at least this many seconds longer
 
 
 def _is_rate_limit(error: Exception) -> bool:
@@ -216,6 +220,8 @@ def _wait_for_limit(error: Exception, attempt: int, what: str = "The model is at
         pause = float(headers["retry-after"])
     else:
         pause = RATE_LIMIT_PAUSE if _is_rate_limit(error) else 2 ** attempt
+    if _is_rate_limit(error):
+        pause = max(pause, RATE_LIMIT_STEP * attempt)   # a limit on tokens a minute can take a while to free up: wait longer each time
     pause = min(pause, 65)
     if _is_rate_limit(error) and pause >= 5:          # a wait of a few seconds is not worth a message
         print(f"{what}. Waiting {pause:.0f} seconds, then trying again.")
@@ -228,7 +234,7 @@ def _create(request: dict, schema=None, hint: str | None = None):
     """Make the call. If the model is at its requests-per-minute limit, say so, wait, and try again."""
     import openai
     connection = client()
-    for attempt in range(1, 7):
+    for attempt in range(1, 11):
         try:
             if _offline():
                 return connection.responses.create(**request, text_format=schema, offline_hint=hint)
@@ -237,7 +243,7 @@ def _create(request: dict, schema=None, hint: str | None = None):
             return connection.responses.create(**request)
         except openai.APIError as error:
             may_pass = isinstance(error, (openai.APIConnectionError, openai.InternalServerError)) or _is_rate_limit(error)
-            if not may_pass or attempt == 6:
+            if not may_pass or attempt == 10:
                 raise
             _wait_for_limit(error, attempt)
 
@@ -374,7 +380,8 @@ def ask(prompt: str, instructions: str | None = None, model: str | None = None,
     """Send one prompt to the course model and return its Answer.
 
     image   a file path or web address of a picture for the model to look at
-    schema  a class that lists the fields you want back; the result is in answer.data
+    schema  a class that lists the fields you want back; the result is in answer.data.
+            list[MyClass] asks for a list of such records: answer.data is then a list
     cache   True keeps the answer in a file, so asking again is instant and free
     effort  how hard the model thinks before answering: "minimal", "low", "medium" or "high"
     tools   Python functions the model may ask your code to run; what it asked for is in answer.calls
@@ -393,7 +400,25 @@ def ask(prompt: str, instructions: str | None = None, model: str | None = None,
     hint = prompt if image is None else f"{prompt}\n[image: {image}]"
     if tools:
         return _send_with_tools(request, tools, hint)
+    if typing.get_origin(schema) is list:
+        # A list of records, such as schema=list[Label]. The service wants one object back, so the list
+        # travels inside a small wrapper, and answer.data is the plain list again.
+        wrapper = _list_wrapper(typing.get_args(schema)[0])
+        answer = _send(request, schema=wrapper, cache=cache, hint=hint)
+        answer.data = list(answer.data.items) if answer.data is not None else []
+        return answer
     return _send(request, schema=schema, cache=cache, hint=hint)
+
+
+_wrappers: dict = {}
+
+
+def _list_wrapper(item):
+    """A schema with one field, `items`, holding a list of `item` records."""
+    if item not in _wrappers:
+        from pydantic import create_model
+        _wrappers[item] = create_model(f"ListOf{item.__name__}", items=(list[item], ...))
+    return _wrappers[item]
 
 
 def chat(messages: list[dict], instructions: str | None = None, model: str | None = None,
@@ -549,8 +574,43 @@ def limits() -> dict:
             "tokens_per_minute": int(reply.headers.get("x-ratelimit-limit-tokens", 0))}
 
 
+
+# ---------- small helpers that many sessions share ----------
+
+def batches(items, size: int = 10) -> list:
+    """Cut a list (or a table) into pieces of `size`, in order: one piece per request."""
+    if hasattr(items, "iloc"):                      # a pandas table: one list of row dictionaries per piece
+        items = items.to_dict("records")
+    items = list(items)
+    return [items[start:start + size] for start in range(0, len(items), size)]
+
+
+def numbered(texts) -> str:
+    """Texts as a numbered list, one per line: "1. ...", "2. ...". The model refers to them by number."""
+    lines = []
+    for number, text in enumerate(texts, start=1):
+        lines.append(f"{number}. {text}")
+    return "\n".join(lines)
+
+
+def same_text(read, truth) -> bool:
+    """True when two texts match once capitals, spaces and punctuation are ignored: "LH-1042" and "lh 1042"."""
+    def simple(text):
+        return "".join(character for character in str(text).lower() if character.isalnum())
+    return simple(read) == simple(truth)
+
+
+def same_number(read, truth) -> bool:
+    """True when two amounts match to the cent, or when both are missing."""
+    def missing(value):
+        return value is None or value == "" or value != value       # value != value is True only for NaN
+    if missing(read) or missing(truth):
+        return missing(read) and missing(truth)
+    return abs(float(read) - float(truth)) < 0.005
+
+
 from .services import analyze, harm_scores, read_document, redact, shield, translate  # noqa: E402  (kept at the end on purpose)
 
-__all__ = ["ask", "chat", "stream", "Answer", "translate", "analyze", "read_document", "raw_call", "limits",
+__all__ = ["ask", "chat", "stream", "Answer", "batches", "numbered", "same_text", "same_number", "translate", "analyze", "read_document", "raw_call", "limits",
            "redact", "harm_scores", "shield", "tool_description", "embed", "embedding_deployment", "LIBRARY", "REPO", "EMBEDDING_SIZE",
            "settings", "client", "deployment_name", "other_deployment", "base_url", "price_for", "price_known", "PRICES"]

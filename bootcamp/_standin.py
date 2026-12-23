@@ -433,11 +433,11 @@ def _load(name: str):
     import numpy as np
     file = _index_file(name)
     if not file.is_file():
-        # A later session's notebook, checked by itself: behave as if Session 16 had been run.
-        from . import EMBEDDING_SIZE, LIBRARY
-        pages = [json.loads(line) for line in (LIBRARY / "pages.jsonl").read_text(encoding="utf-8").splitlines()]
-        file.write_text(json.dumps([page | {"chunking": "page", "vector": fake_embedding(f"{page['title']}\n{page['text']}", EMBEDDING_SIZE)}
-                                    for page in pages]))
+        # The class index holds every cut of the library and of Project 3's guides: fill the stand-in the same way.
+        from . import EMBEDDING_SIZE
+        from ._class_index import all_records
+        file.write_text(json.dumps([record | {"vector": fake_embedding(f"{record['title']}\n{record['text']}", EMBEDDING_SIZE)}
+                                    for record in all_records()]))
     stamp = file.stat().st_mtime_ns
     if name not in _INDEXES or _INDEXES[name][0] != stamp:
         records = json.loads(file.read_text())

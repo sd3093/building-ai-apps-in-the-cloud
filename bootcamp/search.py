@@ -1,11 +1,14 @@
 """Azure AI Search for Sessions 16 to 20: one index, four ways to search it.
 
-    from bootcamp.search import create_index, upload, find, count, remove
+    from bootcamp.search import find, count
 
-Settings (saved with `python -m bootcamp setup`):
-    AZURE_SEARCH_ENDPOINT   https://YOUR-SERVICE.search.windows.net
-    AZURE_SEARCH_API_KEY    an admin key of the search service
-    AZURE_SEARCH_INDEX      the name of your own index, for example larkfield-maria
+Settings (in the line your instructor emailed you, saved with `python -m bootcamp setup`):
+    AZURE_SEARCH_ENDPOINT   https://THE-SERVICE.search.windows.net
+    AZURE_SEARCH_API_KEY    the class's search-only key: it can look things up but not change anything
+    AZURE_SEARCH_INDEX      the class index, larkfield-class
+
+create_index, upload, remove and delete_index change an index, so they need an admin key. In this course
+only the instructor uses them, to build the class index.
 
 With BOOTCAMP_OFFLINE=1 a small stand-in index on disk answers instead, so every notebook still runs.
 """
@@ -51,8 +54,8 @@ def index_name(name: str | None = None) -> str:
     """The index to use: the name given, or AZURE_SEARCH_INDEX from your settings."""
     name = name or ("larkfield-offline" if _offline() else settings().get("AZURE_SEARCH_INDEX"))
     if not name:
-        raise RuntimeError("Missing setting: AZURE_SEARCH_INDEX. Choose a name for your own index, for example "
-                           "larkfield-maria. In the terminal, run:  python -m bootcamp setup  and paste AZURE_SEARCH_INDEX=larkfield-maria")
+        raise RuntimeError("Missing setting: AZURE_SEARCH_INDEX. It is in the settings line your instructor emailed you. "
+                           "In the terminal, run:  python -m bootcamp setup  and paste that line again.")
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,126}[a-z0-9]", name) or "--" in name:
         raise ValueError(f"'{name}' cannot be an index name. Use lowercase letters, digits and single dashes.")
     return name
@@ -79,8 +82,9 @@ def _request(method: str, path: str, body: dict | None = None, allow: tuple = ()
     except ValueError:
         detail = response.text[:300]
     if response.status_code in (401, 403):
-        raise RuntimeError(f"The search service rejected the key (error {response.status_code}). Check AZURE_SEARCH_API_KEY. "
-                           "Creating an index and uploading need an admin key, not a query key.")
+        raise RuntimeError(f"The search service said no (error {response.status_code}). If you were searching, check "
+                           "AZURE_SEARCH_API_KEY. If you were changing the index: the class key can search but not change "
+                           "anything, so creating, uploading and deleting are for your instructor.")
     if response.status_code == 404:
         raise RuntimeError(f"The search service found nothing at {path.split('?')[0]} (error 404). "
                            "If the index does not exist yet, run create_index() first.")
@@ -104,7 +108,7 @@ def service_info() -> dict:
 
 
 def create_index(name: str | None = None, fresh: bool = False) -> list[dict]:
-    """Create your index with the course's seven fields. Returns the fields, one row each.
+    """Create an index with the course's seven fields (instructor only: it needs an admin key). Returns the fields, one row each.
 
     Running it again changes nothing. fresh=True deletes the index and everything in it first.
     """

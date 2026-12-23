@@ -1,20 +1,21 @@
-"""Triage a file of customer complaints and report how well it went.
+"""Triage customer complaints from a CSV file and report how well it went.
 
-    python triage.py --limit 20                           # triage the first 20 complaints
-    python triage.py --report data/model_results_500.csv  # print the report for a finished run
+    python triage.py
 
-Each request carries ten complaints. Answers are cached, so a second run is free.
+Change LIMIT to triage more or fewer complaints. Answers are cached, so running it again costs nothing.
 """
-import argparse
 import csv
 import json
 import os
 
-from bootcamp import ask
+from bootcamp import ask, batches
+
+INPUT = "data/complaints_500.csv"
+OUTPUT = "outputs/triage_results.csv"
+LIMIT = 20                     # how many complaints to triage
 
 CATEGORIES = ["delivery", "order_status", "product_fault", "returns_refunds", "other"]
 URGENCIES = ["urgent", "normal"]
-BATCH = 10
 
 PROMPT = """You sort customer messages for a home-goods retailer. Some are in Spanish.
 For each numbered message choose one category from: {categories}.
@@ -26,107 +27,68 @@ MESSAGES:
 {messages}"""
 
 
-def load(path):
-    """Read a CSV file into a list of dictionaries."""
-    with open(path, encoding="utf-8") as file:
-        return list(csv.DictReader(file))
-
-
-def triage_batch(batch):
-    """Send up to ten complaints in one request. Returns (records, cost in dollars)."""
-    messages = "\n".join(f"{number}. {row['text']}" for number, row in enumerate(batch, start=1))
+def triage_ten(rows):
+    """Send up to ten complaints in one request. Returns the model's records and what the call cost."""
+    messages = ""
+    for number, row in enumerate(rows, start=1):
+        messages += f"{number}. {row['text']}\n"
     answer = ask(PROMPT.format(categories=", ".join(CATEGORIES), messages=messages), cache=True)
     try:
         records = json.loads(answer.text)
     except json.JSONDecodeError:
-        return [], answer.cost
-    good = [record for record in records
-            if isinstance(record, dict) and record.get("category") in CATEGORIES and record.get("urgency") in URGENCIES]
-    return good, answer.cost
+        records = []           # not JSON at all: every complaint in this batch counts as failed
+    if not isinstance(records, list):
+        records = []           # JSON, but not the list we asked for
+    return records, answer.cost
 
 
-def run(rows, limit):
-    """Triage the first `limit` rows. Every row gets a result, even when the model's answer was unusable."""
-    rows = rows[:limit]
-    results, cost = [], 0.0
-    for start in range(0, len(rows), BATCH):
-        batch = rows[start:start + BATCH]
-        try:
-            records, spent = triage_batch(batch)
-        except RuntimeError as error:
-            print(f"Rows {start + 1} to {start + len(batch)} failed: {error}")
-            records, spent = [], 0.0
-        cost += spent
-        by_number = {}
+# 1. Read the complaints
+with open(INPUT, encoding="utf-8") as file:
+    complaints = list(csv.DictReader(file))[:LIMIT]
+
+# 2. Triage them, ten per request
+results = []
+cost = 0.0
+for rows in batches(complaints, 10):
+    try:
+        records, spent = triage_ten(rows)
+    except RuntimeError as error:      # the request itself failed: note it and carry on
+        print("A batch failed:", error)
+        records, spent = [], 0.0
+    cost += spent
+    for number, row in enumerate(rows, start=1):
+        found = {}
         for record in records:
-            try:
-                by_number[int(record["id"])] = record
-            except (KeyError, TypeError, ValueError):
-                pass
-        for number, row in enumerate(batch, start=1):
-            record = by_number.get(number)
-            results.append({
-                "id": row["id"],
-                "category": row["category"],
-                "urgency": row["urgency"],
-                "model_category": record["category"] if record else "",
-                "model_urgency": record["urgency"] if record else "",
-                "status": "ok" if record else "failed",
-            })
-        print(f"{len(results)} of {len(rows)} done")
-    return results, cost
+            if record.get("id") == number:
+                found = record
+        usable = found.get("category") in CATEGORIES and found.get("urgency") in URGENCIES
+        results.append({"id": row["id"], "category": row["category"], "urgency": row["urgency"],
+                        "model_category": found.get("category", ""), "model_urgency": found.get("urgency", ""),
+                        "status": "ok" if usable else "failed"})
+    print(len(results), "of", len(complaints), "done")
 
+# 3. Save every result
+os.makedirs("outputs", exist_ok=True)
+with open(OUTPUT, "w", newline="", encoding="utf-8") as file:
+    writer = csv.DictWriter(file, fieldnames=list(results[0]))
+    writer.writeheader()
+    writer.writerows(results)
 
-def save(results, path):
-    with open(path, "w", newline="", encoding="utf-8") as file:
-        writer = csv.DictWriter(file, fieldnames=list(results[0]))
-        writer.writeheader()
-        writer.writerows(results)
+# 4. Report
+ok = [row for row in results if row["status"] == "ok"]
+right_category = 0
+right_urgency = 0
+for row in ok:
+    if row["model_category"] == row["category"]:
+        right_category += 1
+    if row["model_urgency"] == row["urgency"]:
+        right_urgency += 1
 
-
-def report(results, cost=None):
-    done = [row for row in results if row["status"] == "ok"]
-    failed = len(results) - len(done)
-    print(f"\nComplaints:        {len(results)}")
-    print(f"Failed:            {failed}")
-    if not done:
-        return
-    category = sum(row["model_category"] == row["category"] for row in done) / len(done)
-    urgency = sum(row["model_urgency"] == row["urgency"] for row in done) / len(done)
-    urgent = [row for row in done if row["urgency"] == "urgent"]
-    caught = sum(row["model_urgency"] == "urgent" for row in urgent)
-    print(f"Category accuracy: {category:.1%}")
-    print(f"Urgency accuracy:  {urgency:.1%}")
-    print(f"Urgent caught:     {caught} of {len(urgent)}")
-    if cost is not None:
-        print(f"Cost of this run:  ${cost:.4f}")
-    print("\nAccuracy by category")
-    for name in CATEGORIES:
-        rows = [row for row in done if row["category"] == name]
-        if rows:
-            share = sum(row["model_category"] == name for row in rows) / len(rows)
-            print(f"  {name:16} {share:.0%}  of {len(rows)}")
-
-
-def main():
-    parser = argparse.ArgumentParser(description="Triage customer complaints.")
-    parser.add_argument("--input", default="data/complaints_500.csv")
-    parser.add_argument("--limit", type=int, default=20, help="how many complaints to triage")
-    parser.add_argument("--output", default="outputs/triage_results.csv")
-    parser.add_argument("--report", help="print the report for an existing results file and stop")
-    args = parser.parse_args()
-    if args.report:
-        if not os.path.exists(args.report):
-            print(f"{args.report} is not there yet. Make it with:\n  python triage.py --limit 500 --output {args.report}")
-            return
-        report(load(args.report))
-        return
-    results, cost = run(load(args.input), args.limit)
-    os.makedirs(os.path.dirname(args.output) or ".", exist_ok=True)
-    save(results, args.output)
-    report(results, cost)
-    print(f"\nResults saved to {args.output}")
-
-
-if __name__ == "__main__":
-    main()
+print()
+print("Complaints:       ", len(results))
+print("Failed:           ", len(results) - len(ok))
+if ok:
+    print("Category accuracy:", f"{right_category / len(ok):.0%}")
+    print("Urgency accuracy: ", f"{right_urgency / len(ok):.0%}")
+print("Cost of this run: ", f"${cost:.4f}")
+print("Results saved to  ", OUTPUT)
