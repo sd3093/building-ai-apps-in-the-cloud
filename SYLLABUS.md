@@ -116,7 +116,7 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 - Schemas: telling a model which fields you want
 - Scoring extraction against an answer key
 
-**Python:** classes as schemas, functions that return records, `groupby`\
+**Python:** classes as schemas, functions that return records, a table of results\
 **Azure:** Document Intelligence, GPT-5 mini\
 **Your turn:** read a receipt or invoice of your own
 
@@ -144,7 +144,7 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 - Specialist service or language model: what each is good at
 - Scoring both on the same labelled data
 
-**Python:** filtering rows, `groupby`, a bar chart\
+**Python:** a loop that sorts mistakes by kind, a table of scores, a bar chart\
 **Azure:** Language, GPT-5 mini\
 **Your turn:** give both the same message, mixing praise and a problem
 
@@ -186,7 +186,7 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 - Development and held-out test sets
 - Accuracy as the judge of a prompt
 
-**Python:** string templates, a regular expression, a dictionary of scores, a bar chart\
+**Python:** a prompt template with a slot, a dictionary of scores, a bar chart\
 **Azure:** GPT-5 mini\
 **Your turn:** change the prompt to fix three messages it got wrong, and keep the change only if the score goes up
 
@@ -246,7 +246,7 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 - Honest rewriting: no invented experience
 - The Project 2 brief
 
-**Python:** reading a PDF, sets of words, a dictionary of weights\
+**Python:** reading a PDF, counting shared words, a dictionary of weights, a loop that adds up a score\
 **Azure:** GPT-5 mini\
 **Your turn:** check a line from your own resume against a requirement, then open Project 2
 
@@ -261,7 +261,7 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 - Similarity between two texts
 - Keyword search against semantic search, on forty questions
 
-**Python:** numpy arrays, a dot product, sorting scores, a scatter chart\
+**Python:** lists of numbers, a loop that multiplies and adds, picking the top scores, a scatter chart\
 **Azure:** text-embedding-3-small, GPT-5 mini\
 **Your turn:** ask the library three questions, one it cannot answer
 
@@ -305,7 +305,7 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 - The scorecard
 - Telling a retrieval failure from a generation failure
 
-**Python:** an f-string that builds a long prompt, a regular expression, a true/false table\
+**Python:** an f-string that builds a long prompt, a function that finds the cited numbers, rows with true and false checks\
 **Azure:** Azure AI Search, text-embedding-3-small, GPT-5 mini\
 **Your turn:** test it on three questions, one the library cannot answer
 
@@ -344,7 +344,7 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 
 ## Projects
 
-Each project gives you a working starter with five weak pieces to improve, a brief, and `check_project.py`, which tells you which pieces are done.
+Each project gives you a working starter with five weak pieces to improve, a brief, and `check_project.py`, which tells you which pieces are done. Most of the work is deciding and describing: a schema, a prompt, a rule, a test question. The Python you write is a few lines at a time, and the course helper does the hard parts. Each brief ends with an optional "Take it further" list for anyone who wants more.
 
 ### Project 1: Claims tracker
 
@@ -352,6 +352,7 @@ Each project gives you a working starter with five weak pieces to improve, a bri
 
 - **You write:** the claim schema, the extraction prompt, amount and date clean-up, the follow-up rules, the accuracy check
 - **Done when:** every form is in the tracker, the accuracy report prints, and you have explained three failures you found and what you changed
+- **Optional:** your own documents, a comparison with a prebuilt model, rules that catch every problem form, the cost of 1,000 forms
 
 ### Project 2: Resume and job-match coach
 
@@ -359,6 +360,7 @@ Each project gives you a working starter with five weak pieces to improve, a bri
 
 - **You write:** the requirements schema, the evidence-matching prompt, the quote check, the score, the rewrite prompt
 - **Done when:** it runs on your own resume and a real posting, every quote is verified or marked as not found, and you can show a case where keyword matching failed and the model did not
+- **Optional:** a second posting, required against preferred, a follow-up chat, a test of your safeguard
 
 ### Project 3: Policy assistant (capstone)
 
@@ -366,7 +368,7 @@ Each project gives you a working starter with five weak pieces to improve, a bri
 
 - **You write:** the choice of chunking, the retrieval, the grounded prompt, fifteen test questions, the checks
 - **Done when:** all five pieces pass, your scorecard runs on your own questions, you can explain one failure, and the app answers one question and declines another
-- **Optional:** put the app on the web, so someone else can try it
+- **Optional:** put the app on the web, search one guide at a time, handle follow-up questions, give the assistant a tool
 
 ---
 

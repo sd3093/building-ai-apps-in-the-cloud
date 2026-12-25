@@ -95,6 +95,7 @@ def analyze(texts: list[str] | str, kind: str = "sentiment", language: str = "en
     """
     if isinstance(texts, str):
         texts = [texts]
+    texts = list(texts)                     # a column of a table works too
     if kind not in LANGUAGE_KINDS:
         raise ValueError(f"kind must be one of {', '.join(LANGUAGE_KINDS)}, not '{kind}'")
     if _offline():

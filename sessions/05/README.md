@@ -17,7 +17,7 @@ You read photographed invoices and receipts three ways, write `extract(document)
 3. Schemas: telling a model which fields you want
 4. Scoring extraction against an answer key
 
-Python you use today: classes as schemas, functions that return records, `groupby` on a results table.
+Python you use today: a class as a schema, functions that return records, a table of results.
 
 ## Before you start
 

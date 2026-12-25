@@ -243,7 +243,8 @@ def _create(request: dict, schema=None, hint: str | None = None):
             return connection.responses.create(**request)
         except openai.APIError as error:
             may_pass = isinstance(error, (openai.APIConnectionError, openai.InternalServerError)) or _is_rate_limit(error)
-            if not may_pass or attempt == 10:
+            last_try = 10 if _is_rate_limit(error) else 4     # a rate limit clears with time; a wrong address never does
+            if not may_pass or attempt >= last_try:
                 raise
             _wait_for_limit(error, attempt)
 
@@ -499,6 +500,7 @@ def embed(texts: list[str] | str, cache: bool = True) -> list[list[float]]:
     """
     if isinstance(texts, str):
         texts = [texts]
+    texts = list(texts)                     # a column of a table works too
     model = "offline-stand-in" if _offline() else embedding_deployment()
     files = [cache_folder() / ("e-" + hashlib.sha256(f"{model}|{EMBEDDING_SIZE}|{text}".encode()).hexdigest()[:24] + ".json")
              for text in texts]
@@ -577,40 +579,10 @@ def limits() -> dict:
 
 # ---------- small helpers that many sessions share ----------
 
-def batches(items, size: int = 10) -> list:
-    """Cut a list (or a table) into pieces of `size`, in order: one piece per request."""
-    if hasattr(items, "iloc"):                      # a pandas table: one list of row dictionaries per piece
-        items = items.to_dict("records")
-    items = list(items)
-    return [items[start:start + size] for start in range(0, len(items), size)]
-
-
-def numbered(texts) -> str:
-    """Texts as a numbered list, one per line: "1. ...", "2. ...". The model refers to them by number."""
-    lines = []
-    for number, text in enumerate(texts, start=1):
-        lines.append(f"{number}. {text}")
-    return "\n".join(lines)
-
-
-def same_text(read, truth) -> bool:
-    """True when two texts match once capitals, spaces and punctuation are ignored: "LH-1042" and "lh 1042"."""
-    def simple(text):
-        return "".join(character for character in str(text).lower() if character.isalnum())
-    return simple(read) == simple(truth)
-
-
-def same_number(read, truth) -> bool:
-    """True when two amounts match to the cent, or when both are missing."""
-    def missing(value):
-        return value is None or value == "" or value != value       # value != value is True only for NaN
-    if missing(read) or missing(truth):
-        return missing(read) and missing(truth)
-    return abs(float(read) - float(truth)) < 0.005
-
-
+from .helpers import (ask_each, bar_chart, batches, bracket_numbers, column, contains, days_between, key_words, meaning_map,  # noqa: E402
+                      missed, numbered, numbered_lines, read_date, read_records, same_number, same_text, share_correct, tidy, top)
 from .services import analyze, harm_scores, read_document, redact, shield, translate  # noqa: E402  (kept at the end on purpose)
 
-__all__ = ["ask", "chat", "stream", "Answer", "batches", "numbered", "same_text", "same_number", "translate", "analyze", "read_document", "raw_call", "limits",
+__all__ = ["ask", "chat", "stream", "Answer", "batches", "numbered", "same_text", "same_number", "ask_each", "bar_chart", "bracket_numbers", "column", "contains", "days_between", "key_words", "meaning_map", "missed", "numbered_lines", "read_date", "read_records", "share_correct", "tidy", "top", "translate", "analyze", "read_document", "raw_call", "limits",
            "redact", "harm_scores", "shield", "tool_description", "embed", "embedding_deployment", "LIBRARY", "REPO", "EMBEDDING_SIZE",
            "settings", "client", "deployment_name", "other_deployment", "base_url", "price_for", "price_known", "PRICES"]
