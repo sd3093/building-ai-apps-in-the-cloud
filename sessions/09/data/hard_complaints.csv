@@ -1,0 +1,11 @@
+id,text,category,urgency
+C1782,"The tracking link for my coffee table shows an error. I cannot see where it is. I fly out on Thursday and need it before then. This is not the first time. Your chat bot was no help. If this is not fixed I will want my money back, but I would prefer it sorted. I look forward to hearing from you.",order_status,urgent
+C1831,"To whom it may concern, Bag of fixings for the TV stand was not in the box. Part numbers F3 and F7. Without the fixing kit it cannot be attached to the wall and it is not safe around my toddler. If this is not fixed I will want my money back, but I would prefer it sorted. Please call Tomasz Larsen on 07700 900476 or email tomasz.larsen63@example.com. I look forward to hearing from you.",product_fault,urgent
+C1574,"The fridge freezer arrived today with a deep dent in the side. The box was crushed. I am a long-standing customer. The tracking page never worked either, but that is a side issue. Please get back to me.",delivery,normal
+C0767,"Hi, I stayed in all day for the coffee table delivery and nobody came. The slot was 8 to 12. Your chat bot was no help. By the way, my loyalty points did not show either, but that can wait.",delivery,normal
+C1428,"Buenos días, Mi frigorífico nuevo pierde agua por debajo. Se está descongelando toda la comida y tengo insulina que debe estar fría. Gracias.",product_fault,urgent
+C1730,"Buenas tardes, Me quedé en casa toda la mañana para la entrega y no vino nadie. Pedí un día sin sueldo para esperar y no puedo volver a hacerlo. Un saludo.",delivery,urgent
+C0901,"Hola, El escritorio llegó sin los tornillos. No puedo montarlo. Mi teléfono es 07700 900437. Muchas gracias.",product_fault,normal
+C1557,"HI THERE, DELIVERY FOR ORDER LH-450728 KEEPS SLIPPING. FIRST TUESDAY, THEN FRIDAY, NOW NO DATE AT ALL. NOBODY HAS CONTACTED ME. THANKS.",delivery,normal
+C0423,"HELLO, I ORDERED A SET OF PANS 2 DAYS AGO AND IT STILL SAYS 'PROCESSING'. WHEN WILL IT SHIP? THANK YOU.",order_status,normal
+C1927,"hi, the coffee machine was left outside the wrong flat at lk11 7je. a neighbour found it two days later. it is sitting in the rain as i type this and it is an electrical item. i ordered it on the website. thank you.",delivery,urgent

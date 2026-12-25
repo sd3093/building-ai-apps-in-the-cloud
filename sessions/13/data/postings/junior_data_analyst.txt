@@ -1,0 +1,42 @@
+LARKFIELD HOME
+Junior Data Analyst, Customer Operations
+Location: Leeds, with up to three days a week from home
+Salary: £27,000 to £30,500 a year
+Contract: Fixed-term for 12 months, full-time (37.5 hours a week)
+Closing date: 29 January 2027
+Reference: LH-HR-2317
+
+About the role
+The customer operations team wants to understand why customers contact us and
+what it costs. You will work with two analysts and report to the Head of
+Customer Operations. This is a first analyst job: we care more about how you
+think than about how long you have done it.
+
+What you will do
+- Build the weekly report on complaints: volumes, themes and response times.
+- Answer questions from team leads, such as "which postcodes had the most late
+  deliveries last month?"
+- Check the labels that our AI triage tool gives to customer messages, and
+  measure how often it is right.
+- Keep our data tidy: spot duplicates, gaps and dates that cannot be true.
+
+Requirements
+- Able to work with data in spreadsheets, including formulas and pivot tables.
+- Some experience with SQL or Python. A course or a personal project counts.
+- Able to explain a number to someone who does not work with data.
+- Careful with detail, and honest about what the data cannot show.
+
+Nice to have
+- Experience with a charting tool such as Power BI or Tableau.
+- Any experience of customer service work.
+- Experience of calling an AI model from code, or of checking the accuracy of
+  one.
+- A degree is not required.
+
+What we offer
+25 days of holiday plus bank holidays, a staff discount, a pension with 5%
+employer contribution, and a learning budget of £800 a year.
+
+How to apply
+Send a CV and a link to one piece of analysis you are proud of to
+careers@larkfieldhome.example by the closing date.

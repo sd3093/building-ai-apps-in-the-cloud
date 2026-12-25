@@ -1,0 +1,201 @@
+id,text,category,urgency,theme,language,has_contact_details
+C1563,"Hello, The fridge freezer is leaking water from underneath. It is only 4 weeks old.",product_fault,normal,appliance_fault,en,no
+C1799,"Hi, The set of curtains I ordered is late again. This is the second new date you have given me. The confirmation email is attached.",delivery,normal,late_delivery,en,no
+C1952,"To whom it may concern, I ordered a dining table and a storage boxes. Only the storage boxes came. Is the rest on its way? I have emailed twice already.",order_status,normal,partial_order,en,no
+C0825,Second time the driver has missed the slot for my dishwasher. The app says 'attempted' but nobody knocked. Your chat bot was no help. I called yesterday and was on hold for 40 minutes. Thank you.,delivery,normal,missed_slot,en,no
+C0560,"Hi, My parcel was left on the doorstep in the rain. Order LH-553586. I ordered it on the website. Your chat bot was no help. The tracking page never worked either, but that is a side issue. Regards",delivery,normal,left_unattended,en,no
+C1891,"To whom it may concern, Your support agent sorted my problem in five minutes. Really impressed. Please get back to me.",other,normal,compliment,en,no
+C0922,"Hi, Order LH-840032 turned up damaged. The packaging was torn open and one corner is smashed. I have emailed twice already.",delivery,normal,damaged_in_transit,en,no
+C0558,"Hi there, I was told 5 working days for the refund. It has been 8 weeks. I am a long-standing customer. My email is zofia.mensah93@example.com. Thanks.",returns_refunds,normal,refund_delay,en,yes
+C0496,"HI THERE, RETURN COLLECTION WAS BOOKED FOR MONDAY AND NO ONE CAME. THIS IS NOT THE FIRST TIME. BY THE WAY, MY LOYALTY POINTS DID NOT SHOW EITHER, BUT THAT CAN WAIT. YOU CAN REACH ME ON 07700 900456. PLEASE GET BACK TO ME.",returns_refunds,normal,return_pickup,en,yes
+C0843,How do I send back the TV stand? It is too big to take to a store. The confirmation email is attached.,returns_refunds,normal,return_pickup,en,no
+C1436,"Hello, Order LH-152110 turned up damaged. The packaging was torn open and one corner is smashed. Order number LH-152110. Nobody has contacted me. You can reach me on 07700 900368. Thanks.",delivery,normal,damaged_in_transit,en,yes
+C1729,"To whom it may concern, Do you have the set of curtains in stock at Northgate? The website does not say.",other,normal,store_question,en,no
+C0690,"Good morning, The chest of drawers was left outside the wrong flat at LK10 5HG. A neighbour found it two days later. I have photos if you need them. I ordered it on the website.",delivery,normal,left_unattended,en,no
+C0543,"Estimado equipo, Dejaron la caja en la puerta de otro vecino en LK1 3FA. Soy Mei Lindqvist, mi correo es mei.lindqvist16@example.com.",delivery,normal,left_unattended,es,yes
+C1634,"Buenas tardes, Devolví el colchón hace 5 semanas y todavía no tengo el reembolso. Muchas gracias.",returns_refunds,normal,refund_delay,es,no
+C0721,The display on my tumble dryer shows an error code and nothing happens. My email is nadia.bennett60@example.com. Thank you.,product_fault,normal,appliance_fault,en,yes
+C0100,My loyalty points from order LH-101140 have not been added. Regards,other,normal,loyalty_points,en,no
+C1167,"Hello, The fabric on my new office chair is coming apart at the seam after 5 weeks. The frame collapsed while my son was on it. He is fine but it is dangerous. Nobody has contacted me. Please get back to me.",product_fault,urgent,furniture_defect,en,no
+C1858,"Hola, El repartidor no apareció en la franja de entrega de hoy. Esperé cuatro horas.",delivery,normal,missed_slot,es,no
+C0215,The points voucher you emailed says it is invalid. Can someone look into this?,other,normal,loyalty_points,en,no
+C0223,"I stayed in all day for the TV stand delivary and nobody came. The slot was 8 to 12. By the way, my loyalty points did not show either, but that can wait. Regards",delivery,normal,missed_slot,en,no
+C1655,"Hi, My order has not moved since I placed it. Is the bedside lamp actually in stock? It is for a wedding on Saturday. If it will not arrive, tell me today so I can buy elsewhere. If this is not fixed I will want my money back, but I would prefer it sorted. Please get back to me.",order_status,urgent,not_shipped,en,no
+C0731,"Hi, The bed frame has a split in the wood along the back. I only noticed when I unwrapped it. The frame collapsed while my son was on it. He is fine but it is dangerous. Please get back to me.",product_fault,urgent,furniture_defect,en,no
+C0141,Still waiting for the tumble dryer. The email said it would be here 2 days ago. The postcode is LK4 7JD. Please get back to me.,delivery,normal,late_delivery,en,no
+C0339,"Estimado equipo, El pedido LH-660217 llegó dañado. Una esquina está rota.",delivery,normal,damaged_in_transit,es,no
+C1781,"Hi there, My parcel was left on the doorstep in the rain. Order LH-458401. Order number LH-458401. Your chat bot was no help. Regards",delivery,normal,left_unattended,en,no
+C1107,"Hi, I stayed in all day for the vacuum cleaner delivary and nobody came. The slot was 8 to 12. Order number LH-895618. Regards",delivery,normal,missed_slot,en,no
+C1423,"Hello team, Is there parking at the Harbour Point store, and do you offer assembly? Can someone look into this?",other,normal,store_question,en,no
+C1754,"Hi there, The member of staff at Larkfield Central was so helpful choosing a rug. Please pass on my thanks.",other,normal,compliment,en,no
+C1177,The courier did not come to collect my return for order LH-312872. Thanks.,returns_refunds,normal,return_pickup,en,no
+C1919,The air fryer is missing the power cable. I have emailed twice already. Thank you.,product_fault,normal,missing_parts,en,no
+C1106,"The storage boxes arrived today with a deep dent in the side. The box was crushed. I have photos if you need them. If this is not fixed I will want my money back, but I would prefer it sorted.",delivery,normal,damaged_in_transit,en,no
+C0627,"To whom it may concern, The bookcase sags in the middle already. I have had it for 2 weeks. I called yesterday and was on hold for 40 minutes. Thank you.",product_fault,normal,furniture_defect,en,no
+C1129,"To whom it may concern, What time does the Old Mill store open on Sundays? Please call Amara Sharma on 07700 900972 or email amara.sharma82@example.com. I look forward to hearing from you.",other,normal,store_question,en,yes
+C0759,"hello, i was told 5 working days for the refund. it has been 5 weeks. i am a long-standing customer. thank you.",returns_refunds,normal,refund_delay,en,no
+C1394,"Hi, I returned the bathroom mirror 4 weeks ago and I still have not had my refund. Thanks.",returns_refunds,normal,refund_delay,en,no
+C0626,"Hi, The delivery photo shows a door that is not mine. Where is my tumble dryer? This is not the first time. Your chat bot was no help. You can reach me on 07700 900586. Thank you.",delivery,normal,left_unattended,en,yes
+C0127,"To whom it may concern, The delivery photo shows a door that is not mine. Where is my bathroom mirror? I look forward to hearing from you.",delivery,normal,left_unattended,en,no
+C0536,"Hello, The delivery of order LH-298165 was booked for this morning and the van never arrived at LK9 1JG. I have photos if you need them.",delivery,normal,missed_slot,en,no
+C1370,The bookcase sags in the middle already. I have had it for 4 weeks. I ordered it on the website. I have emailed twice already. Thank you.,product_fault,normal,furniture_defect,en,no
+C0068,"HI, THE MEMBER OF STAFF AT OLD MILL WAS SO HELPFUL CHOOSING A RUG. PLEASE PASS ON MY THANKS. I LOOK FORWARD TO HEARING FROM YOU.",other,normal,compliment,en,no
+C0955,"Hi there, Order LH-136276 turned up damaged. The packaging was torn open and one corner is smashed. There is broken glass in the box and I have small children in the house. You can reach me on 07700 900957. Thanks.",delivery,urgent,damaged_in_transit,en,yes
+C0125,"To whom it may concern, It has been 4 days and order LH-743860 still has not left the warehouse. Your chat bot was no help. I look forward to hearing from you.",order_status,normal,not_shipped,en,no
+C1739,"Hello team, Only half of order LH-747965 has arrived. The washing machine is missing. I look forward to hearing from you.",order_status,normal,partial_order,en,no
+C1531,"Hi there, The chest of drawers is the wrong size. Can I exchange it for the larger one? I look forward to hearing from you.",returns_refunds,normal,exchange,en,no
+C0382,Pedí un horno hace 6 días y sigue en 'procesando'. ¿Cuándo lo envían? Muchas gracias.,order_status,normal,not_shipped,es,no
+C0710,"Good morning, Can I exchange a sofa bought as a gift? I have the gift receipt. I look forward to hearing from you.",returns_refunds,normal,exchange,en,no
+C1578,"Hello, I ordered a bed frame and a storage boxes. Only the storage boxes came. Is the rest on its way?",order_status,normal,partial_order,en,no
+C1504,"Hello, My parcel shows 'out for delivery' since 9 days ago. Is it lost? Nobody has contacted me. Tomasz Rahimi, 25 Station Street, LK10 5AA. Phone 07700 900197. Regards",order_status,normal,tracking_stuck,en,yes
+C1895,The driver left my duvet set in the shared hallway without ringing the bell. I am a long-standing customer.,delivery,normal,left_unattended,en,no
+C1045,The tumble dryer arrived today with a deep dent in the side. The box was crushed.,delivery,normal,damaged_in_transit,en,no
+C1731,The points voucher you emailed says it is invalid.,other,normal,loyalty_points,en,no
+C0290,"Good morning, My wall shelf was meant to arrive 4 days ago and it stil has not turned up. I have taken two days off work for this already and cannot take another. I ordered it on the website. The tracking page never worked either, but that is a side issue. Please call Ingrid Farouk on 07700 900836 or email ingrid.farouk13@example.com.",delivery,urgent,late_delivery,en,yes
+C1375,"Hello, The fabric on my new mattress is coming apart at the seam after 2 weeks. Order number LH-703904.",product_fault,normal,furniture_defect,en,no
+C1904,"Good morning, The delivery photo shows a door that is not mine. Where is my dining table? This is not the first time. You can reach me on 07700 900358. Thanks.",delivery,normal,left_unattended,en,yes
+C0812,The tumble dryer arrived today with a deep dent in the side. The box was crushed. Can someone look into this?,delivery,normal,damaged_in_transit,en,no
+C1426,"Hi there, The delivery photo shows a door that is not mine. Where is my bed frame? Order number LH-629181. Can someone look into this?",delivery,normal,left_unattended,en,no
+C1873,Delivery arrived but the storage boxes is broken. The glass was in pieces inside the box. There is broken glass in the box and I have small children in the house. I am a long-standing customer. Regards,delivery,urgent,damaged_in_transit,en,no
+C0058,"Hi, Your support agent sorted my problem in five minutes. Really impressed. Zofia Sharma, 88 Harbour View, LK7 9EE. Phone 07700 900980. Please get back to me.",other,normal,compliment,en,yes
+C0345,Second time the driver has missed the slot for my set of towels. The app says 'attempted' but nobody knocked. I look forward to hearing from you.,delivery,normal,missed_slot,en,no
+C1755,The tumble dryer came scratched all down the front. The driver saw it and shrugged. Regards,delivery,normal,damaged_in_transit,en,no
+C0275,"Hello team, I ordered a set of curtains and a storage boxes. Only the storage boxes came. Is the rest on its way? The missing item is the one we need tonight for our newborn. I ordered it on the website.",order_status,urgent,partial_order,en,no
+C1966,"Hi there, The points voucher you emailed says it is invalid. Fatima Petrova, 27 Elm Close, LK12 3AG. Phone 07700 900796.",other,normal,loyalty_points,en,yes
+C1123,"Hello, What time does the Riverside store open on Sundays? I look forward to hearing from you.",other,normal,store_question,en,no
+C1544,The driver left my dining table in the shared hallway without ringing the bell. Nobody has contacted me. I have emailed twice already. Thank you.,delivery,normal,left_unattended,en,no
+C0464,"Hello team, The wardrobe was left outside the wrong flat at LK4 7GH. A neighbour found it two days later. I paid extra for a timed slot. The confirmation email is attached. Can someone look into this?",delivery,normal,left_unattended,en,no
+C0189,"Hi there, I returned the cutlery set 3 weeks ago and I still have not had my refund. I ordered it on the website. This is not the first time. I look forward to hearing from you.",returns_refunds,normal,refund_delay,en,no
+C1277,"To whom it may concern, The driver left my wardrobe in the shared hallway without ringing the bell. The postcode is LK9 1ED. I ordered it on the website. Thanks.",delivery,normal,left_unattended,en,no
+C1935,"Good morning, Order LH-941986 turned up damaged. The packaging was torn open and one corner is smashed. It is leaking onto the floor right now and I cannot move it on my own. Thank you.",delivery,urgent,damaged_in_transit,en,no
+C0916,The tracking link for my dishwasher shows an error. I cannot see where it is. This is not the first time. Your chat bot was no help. Thanks.,order_status,normal,tracking_stuck,en,no
+C0539,"I would like to swap the coffee machine for a different colour. Is that possible? Mei Sharma, 59 Church Walk, LK11 7BG. Phone 07700 900421. Regards",returns_refunds,normal,exchange,en,yes
+C0441,"Hi, The set of pans I ordered is late again. This is the second new date you have given me. Callum Price, 88 Harbour View, LK9 1JE. Phone 07700 900679. Please get back to me.",delivery,normal,late_delivery,en,yes
+C1506,I just wanted to say thank you to the driver who delivered my set of pans. He carried it up three floors. I look forward to hearing from you.,other,normal,compliment,en,no
+C1597,"Hello, The tracking link for my duvet set shows an error. I cannot see where it is. This is not the first time. Thank you.",order_status,normal,tracking_stuck,en,no
+C0168,"Hi, My card was charged £45.50 but the order was cancelled. Nobody has contacted me. Your chat bot was no help. The tracking page never worked either, but that is a side issue.",other,normal,double_charge,en,no
+C0608,"Hi there, The delivery of order LH-271484 was booked for this morning and the van never arrived at LK9 1AD. I ordered it on the website. By the way, my loyalty points did not show either, but that can wait.",delivery,normal,missed_slot,en,no
+C0552,"Hello team, How do I send back the microwave? It is too big to take to a store. I called yesterday and was on hold for 40 minutes. Can someone look into this?",returns_refunds,normal,return_pickup,en,no
+C0221,"Hello team, My parcel shows 'out for delivery' since 6 days ago. Is it lost? I have emailed twice already.",order_status,normal,tracking_stuck,en,no
+C0367,"Hi, I stayed in all day for the bed frame delivary and nobody came. The slot was 8 to 12. I called yesterday and was on hold for 40 minutes. Can someone look into this?",delivery,normal,missed_slot,en,no
+C0114,"Good morning, I just wanted to say thank you to the driver who delivered my wall shelf. He carried it up three floors. Thank you.",other,normal,compliment,en,no
+C1076,"Buenos días, ¿a qué hora abre la tienda Riverside los domingos? Muchas gracias.",other,normal,store_question,es,no
+C0182,"Hello team, Delivery for order LH-510642 keeps slipping. First Tuesday, then Friday, now no date at all. We move house on Friday and will have nowhere to sleep without it. Nobody has contacted me. Thanks.",delivery,urgent,late_delivery,en,no
+C1184,"To whom it may concern, Nobody came during my delivery window. No call, no text, nothing. Can someone look into this?",delivery,normal,missed_slot,en,no
+C1154,"hello team, my office chair was delivered with a cracked panel. it was clearly dropped. this is not the first time. please get back to me.",delivery,normal,damaged_in_transit,en,no
+C1708,The fridge freezer I bought last month trips the electrics every time I use it. I am a long-standing customer. You can reach me on 07700 900407. I look forward to hearing from you.,product_fault,normal,appliance_fault,en,yes
+C1450,"To whom it may concern, The delivery photo shows a door that is not mine. Where is my dishwasher? Nobody has contacted me. I am a long-standing customer. By the way, my loyalty points did not show either, but that can wait. Can someone look into this?",delivery,normal,left_unattended,en,no
+C1924,"One box of two was delivered. The email says the order is complete, which it is not. I ordered it on the website. By the way, my loyalty points did not show either, but that can wait. Regards",order_status,normal,partial_order,en,no
+C1616,"The air fryer was left outside the wrong flat at LK3 5HE. A neighbour found it two days later. Yuki Moreno, 58 Church Walk, LK3 5HE. Phone 07700 900474. Please get back to me.",delivery,normal,left_unattended,en,yes
+C1300,"I stayed in all day for the bedside lamp delivery and nobody came. The slot was 8 to 12. If this is not fixed I will want my money back, but I would prefer it sorted. Please call Daniel Lindqvist on 07700 900797 or email daniel.lindqvist94@example.com.",delivery,normal,missed_slot,en,yes
+C0128,My loyalty points from order LH-130899 have not been added. Thank you.,other,normal,loyalty_points,en,no
+C0908,Any update on when my set of curtains will be sent? I paid 6 days ago. Nobody has contacted me. I look forward to hearing from you.,order_status,normal,not_shipped,en,no
+C1587,"Hi there, Is there parking at the Riverside store, and do you offer assembly? Rafael Costa, 36 Bridge Street, LK3 5AD. Phone 07700 900908. Regards",other,normal,store_question,en,yes
+C1219,"Hello, I stayed in all day for the coffee machine delivery and nobody came. The slot was 8 to 12. Nobody has contacted me. Please get back to me.",delivery,normal,missed_slot,en,no
+C0931,"Hello team, Still waiting for the electric oven. The email said it would be here 3 days ago. Nobody has contacted me. Thanks.",delivery,normal,late_delivery,en,no
+C1829,My card was charged £499.50 but the order was cancelled. Regards,other,normal,double_charge,en,no
+C0967,My new dishwasher makes a loud grinding noise and then cuts out. This is not the first time.,product_fault,normal,appliance_fault,en,no
+C1836,How do I use my loyalty points at the checkout? The box is greyed out. My email is rafael.rahimi16@example.com. Can someone look into this?,other,normal,loyalty_points,en,yes
+C0762,"Hello team, I was promised delivery of my bookcase last week. Nothing has arrived at LK4 7EB. I have photos if you need them. This is not the first time. The tracking page never worked either, but that is a side issue. Thank you.",delivery,normal,late_delivery,en,no
+C1398,I had 600 points and now the app shows zero. What happened? I look forward to hearing from you.,other,normal,loyalty_points,en,no
+C1762,"Hi, The delivery photo shows a door that is not mine. Where is my sofa? Can someone look into this?",delivery,normal,left_unattended,en,no
+C1103,"Hello, My card was charged £499.50 but the order was cancelled. Thanks.",other,normal,double_charge,en,no
+C1266,The bookcase sags in the middle already. I have had it for 8 weeks. A shelf fell out and the whole unit is tipping forward. It is not safe to leave. I have emailed twice already. My email is priya.price95@example.com. Regards,product_fault,urgent,furniture_defect,en,yes
+C1575,"Hi, The delivery photo shows a door that is not mine. Where is my dishwasher? Your chat bot was no help. Can someone look into this?",delivery,normal,left_unattended,en,no
+C1720,"Hello team, The rug came scratched all down the front. The driver saw it and shrugged. Nobody has contacted me. Regards",delivery,normal,damaged_in_transit,en,no
+C0310,Los cajones del armario no cierran bien. Un saludo.,product_fault,normal,furniture_defect,es,no
+C1282,"Hi there, I ordered a microwave 5 days ago and it still says 'processing'. When will it ship? I have emailed twice already. Regards",order_status,normal,not_shipped,en,no
+C1191,"Hello, The delivery of order LH-243163 was booked for this morning and the van never arrived at LK5 6AG. By the way, my loyalty points did not show either, but that can wait.",delivery,normal,missed_slot,en,no
+C1588,"Hi there, The air fryer arrived today with a deep dent in the side. The box was crushed. Order number LH-888882. Please call Fatima Lindqvist on 07700 900614 or email fatima.lindqvist83@example.com. Regards",delivery,normal,damaged_in_transit,en,yes
+C1359,"To whom it may concern, My loyalty points from order LH-936146 have not been added. My email is amara.chen6@example.com.",other,normal,loyalty_points,en,yes
+C0251,"Buenas tardes, El repartidor no apareció en la franja de entrega de hoy. Esperé cuatro horas. Muchas gracias.",delivery,normal,missed_slot,es,no
+C1775,"Hi, Any update on when my storage boxes will be sent? I paid 3 days ago. Regards",order_status,normal,not_shipped,en,no
+C0597,Only half of order LH-170918 has arrived. The coffee table is missing. The missing item is the one we need tonight for our newborn. I am a long-standing customer.,order_status,urgent,partial_order,en,no
+C1272,"Hello team, You collected the wardrobe but the money has not come back. Thank you.",returns_refunds,normal,refund_delay,en,no
+C0199,"To whom it may concern, The delivary photo shows a door that is not mine. Where is my wall shelf? It is blocking the fire exit in our building and the landlord wants it moved today. Nobody has contacted me. I have photos if you need them. I look forward to hearing from you.",delivery,urgent,left_unattended,en,no
+C0380,"Hola, Una pata del escritorio es más corta y se mueve.",product_fault,normal,furniture_defect,es,no
+C1594,"Nobody came during my delivery window. No call, no text, nothing. I ordered it on the website. I have emailed twice already. Thank you.",delivery,normal,missed_slot,en,no
+C0432,"Hello team, The member of staff at Old Mill was so helpful choosing a wardrobe. Please pass on my thanks.",other,normal,compliment,en,no
+C0346,"Hi, The delivary of order LH-585092 was booked for this morning and the van never arrived at LK8 2GH. I have photos if you need them.",delivery,normal,missed_slot,en,no
+C1790,I stayed in all day for the kettle delivery and nobody came. The slot was 8 to 12. I am a carer and had to cancel a hospital visit to wait in. Nobody has contacted me. Thanks.,delivery,urgent,missed_slot,en,no
+C1625,"Hello, Where is my refund for order LH-978208? You confirmed the return on the 3rd. Regards",returns_refunds,normal,refund_delay,en,no
+C1449,do you have the bed frame in stock at harbour point? the website does not say. thanks.,other,normal,store_question,en,no
+C0010,"Hi there, Second time the driver has missed the slot for my bathroom mirror. The app says 'attempted' but nobody knocked. Order number LH-649170.",delivery,normal,missed_slot,en,no
+C0518,The air fryer I bought last month trips the electrics every time I use it. Can someone look into this?,product_fault,normal,appliance_fault,en,no
+C1009,"To whom it may concern, The drawers on the wardrobe do not close. The runners are bent. Order number LH-109616. This is not the first time.",product_fault,normal,furniture_defect,en,no
+C0858,"To whom it may concern, I had 500 points and now the app shows zero. What happened? You can reach me on 07700 900855. Please get back to me.",other,normal,loyalty_points,en,yes
+C0729,The mattress I ordered is late again. This is the second new date you have given me. We move house on Friday and will have nowhere to sleep without it. Please get back to me.,delivery,urgent,late_delivery,en,no
+C1932,"Good morning, My order has not moved since I placed it. Is the sofa actually in stock? I am a long-standing customer. If this is not fixed I will want my money back, but I would prefer it sorted. Priya Mensah, 71 Elm Close, LK7 9AB. Phone 07700 900875. Regards",order_status,normal,not_shipped,en,yes
+C0376,"Hi, Can I exchange a wardrobe bought as a gift? I have the gift receipt. Thanks.",returns_refunds,normal,exchange,en,no
+C1011,"Hi, Order LH-499150 turned up damaged. The packaging was torn open and one corner is smashed. Nobody has contacted me. Can someone look into this?",delivery,normal,damaged_in_transit,en,no
+C0436,"Estimado equipo, Dejaron la caja en la puerta de otro vecino en LK12 3BA. Está bloqueando la salida de emergencia del edificio. Un saludo.",delivery,urgent,left_unattended,es,no
+C1584,"Good morning, Can I exchange a kettle bought as a gift? I have the gift receipt. I look forward to hearing from you.",returns_refunds,normal,exchange,en,no
+C1962,"To whom it may concern, The kettle stopped working after 4 days. It will not switch on at all. My email is samuel.lindqvist9@example.com. I look forward to hearing from you.",product_fault,normal,appliance_fault,en,yes
+C1377,"Hello team, Delivery for order LH-816680 keeps slipping. First Tuesday, then Friday, now no date at all. We move house on Friday and will have nowhere to sleep without it. The tracking page never worked either, but that is a side issue. Thanks.",delivery,urgent,late_delivery,en,no
+C0200,"Hello, Only half of order LH-972760 has arrived. The chest of drawers is missing. Order number LH-972760. I have emailed twice already. Can someone look into this?",order_status,normal,partial_order,en,no
+C1559,"Is there parking at the Old Mill store, and do you offer assembly?",other,normal,store_question,en,no
+C0808,"Hi there, One box of two was delivered. The email says the order is complete, which it is not. Your chat bot was no help. I look forward to hearing from you.",order_status,normal,partial_order,en,no
+C1711,"Good morning, The member of staff at Harbour Point was so helpful choosing a storage boxes. Please pass on my thanks. Thanks.",other,normal,compliment,en,no
+C0333,"One door is missing from the bookcase. The box was sealed, so it was packed wrong. Without the fixing kit it cannot be attached to the wall and it is not safe around my toddler.",product_fault,urgent,missing_parts,en,no
+C1284,"Hi there, The drawers on the chest of drawers do not close. The runners are bent. Nobody has contacted me. Regards",product_fault,normal,furniture_defect,en,no
+C1995,"To whom it may concern, My parcel was left on the doorstep in the rain. Order LH-549959. I have photos if you need them. Regards",delivery,normal,left_unattended,en,no
+C0420,"I ordered a TV stand and a set of towels. Only the set of towels came. Is the rest on its way? Nobody has contacted me. By the way, my loyalty points did not show either, but that can wait. Thanks.",order_status,normal,partial_order,en,no
+C1905,"Is there parking at the Northgate store, and do you offer assembly? Nadia Bennett, 93 Mill Lane, LK11 7GE. Phone 07700 900290.",other,normal,store_question,en,yes
+C0610,"Hi, The microwave arrived today with a deep dent in the side. The box was crushed. I called yesterday and was on hold for 40 minutes. I ordered it on the website. The tracking page never worked either, but that is a side issue. Please get back to me.",delivery,normal,damaged_in_transit,en,no
+C1307,My parcel shows 'out for delivery' since 9 days ago. Is it lost? My elderly father depends on it and has been without one for a week. The confirmation email is attached. Regards,order_status,urgent,tracking_stuck,en,no
+C0283,"Hello team, My order came without the sofa. The packing slip lists it but it is not in the box. The missing item is the one we need tonight for our newborn. Your chat bot was no help. Can someone look into this?",order_status,urgent,partial_order,en,no
+C1717,"Hello, The delivery photo shows a door that is not mine. Where is my set of towels? The confirmation email is attached. I paid extra for a timed slot. The tracking page never worked either, but that is a side issue. Kofi Larsen, 37 Orchard Road, LK4 7GH. Phone 07700 900842. Regards",delivery,normal,left_unattended,en,yes
+C0538,"Hi, The display on my kettle shows an error code and nothing happens. Please get back to me.",product_fault,normal,appliance_fault,en,no
+C0981,"To whom it may concern, My parcel shows 'out for delivery' since 3 days ago. Is it lost? I have emailed twice already. Please get back to me.",order_status,normal,tracking_stuck,en,no
+C1638,"Hi there, Your courier left the box behind the bins. It was not there when I got home. The postcode is LK9 1BD. Thank you.",delivery,normal,left_unattended,en,no
+C0779,Can I pay in instalments for a dishwasher? Please call Kofi Haddad on 07700 900885 or email kofi.haddad38@example.com.,other,normal,store_question,en,yes
+C1788,What time does the Riverside store open on Sundays? You can reach me on 07700 900689. Thanks.,other,normal,store_question,en,yes
+C1379,"Good morning, Does the bed frame come with a guarantee, and how long is it? Thanks.",other,normal,store_question,en,no
+C0996,"Good morning, What time does the Northgate store open on Sundays? I look forward to hearing from you.",other,normal,store_question,en,no
+C0562,"Hello team, Bag of fixings for the wardrobe was not in the box. Part numbers F3 and F7. Regards",product_fault,normal,missing_parts,en,no
+C1344,"To whom it may concern, The delivery of order LH-155696 was booked for this morning and the van never arrived at LK5 6FE. This is not the first time. The postcode is LK5 6FE. I look forward to hearing from you.",delivery,normal,missed_slot,en,no
+C1921,"Hello, The storage boxes arrived today with a deep dent in the side. The box was crushed. I have emailed twice already. Regards",delivery,normal,damaged_in_transit,en,no
+C1865,"Hi there, I was promised delivery of my coffee machine last week. Nothing has arrived at LK4 7EA. My mother comes out of hospital tomorrow and it has to be in place before then. I called yesterday and was on hold for 40 minutes. Please get back to me.",delivery,urgent,late_delivery,en,no
+C1388,"To whom it may concern, The electric oven came scratched all down the front. The driver saw it and shrugged. I am a long-standing customer.",delivery,normal,damaged_in_transit,en,no
+C0857,Order LH-948245 turned up damaged. The packaging was torn open and one corner is smashed. You can reach me on 07700 900143.,delivery,normal,damaged_in_transit,en,yes
+C1969,"Hi there, The air fryer is missing the power cable. If this is not fixed I will want my money back, but I would prefer it sorted.",product_fault,normal,missing_parts,en,no
+C0460,I returned the sofa 3 weeks ago and I stil have not had my refund. That money is my rent for this month and I am now overdrawn. Order number LH-208783.,returns_refunds,urgent,refund_delay,en,no
+C1451,"Hi, How do I send back the cutlery set? It is too big to take to a store. Your chat bot was no help. Thank you.",returns_refunds,normal,return_pickup,en,no
+C1006,"Good morning, The amount taken was £29.50 more than the price shown at checkout. Please get back to me.",other,normal,double_charge,en,no
+C1823,"Good morning, The washing machine I ordered is late again. This is the second new date you have given me. I have emailed twice already. I am a long-standing customer.",delivery,normal,late_delivery,en,no
+C0392,"GOOD MORNING, WHERE IS MY REFUND FOR ORDER LH-972869? YOU CONFIRMED THE RETURN ON THE 3RD. I ORDERED IT ON THE WEBSITE. YOUR CHAT BOT WAS NO HELP.",returns_refunds,normal,refund_delay,en,no
+C1396,Your courier left the box behind the bins. It was not there when I got home. The confirmation email is attached. Thank you.,delivery,normal,left_unattended,en,no
+C0840,"To whom it may concern, The washing machine arrived today with a deep dent in the side. The box was crushed. It is leaking onto the floor right now and I cannot move it on my own. The tracking page never worked either, but that is a side issue. You can reach me on 07700 900626. Can someone look into this?",delivery,urgent,damaged_in_transit,en,yes
+C1278,"Hello, My parcel was left on the doorstep in the rain. Order LH-104280.",delivery,normal,left_unattended,en,no
+C1372,"Hi there, The kettle was left outside the wrong flat at LK4 7BH. A neighbour found it two days later. Can someone look into this?",delivery,normal,left_unattended,en,no
+C0417,"Hi, Your driver did not show up for my delivery slot today. I waited the full four hours. Order number LH-950865. I have photos if you need them. Please get back to me.",delivery,normal,missed_slot,en,no
+C0281,"I used a discount code and was still charged the full £45.99. I have been left with no money for food this week because of this. I am a long-standing customer. Daniel Haddad, 16 Bridge Street, LK3 5FF. Phone 07700 900567.",other,urgent,double_charge,en,yes
+C1678,Delivery arrived but the set of towels is broken. The glass was in pieces inside the box. Your chat bot was no help. Please get back to me.,delivery,normal,damaged_in_transit,en,no
+C1152,"One box of two was delivered. The email says the order is complete, which it is not. The missing item is the one we need tonight for our newborn. I ordered it on the website. Thanks.",order_status,urgent,partial_order,en,no
+C0366,"Good morning, I have been charged twice for order LH-542333. Two payments of £45.99 left my account. Regards",other,normal,double_charge,en,no
+C0557,"My parcel shows 'out for delivery' since 5 days ago. Is it lost? I am a long-standing customer. By the way, my loyalty points did not show either, but that can wait.",order_status,normal,tracking_stuck,en,no
+C1293,I had 200 points and now the app shows zero. What happened? Thank you.,other,normal,loyalty_points,en,no
+C1573,"Hi there, The delivery photo shows a door that is not mine. Where is my TV stand? Nobody has contacted me. Regards",delivery,normal,left_unattended,en,no
+C0466,"Hello, Return collection was booked for Monday and no one came. This is not the first time. Please call Priya Rahimi on 07700 900908 or email priya.rahimi10@example.com. Thank you.",returns_refunds,normal,return_pickup,en,yes
+C0273,"Hello, Can I exchange a storage boxes bought as a gift? I have the gift receipt. Fatima Price, 55 Kingfisher Drive, LK10 5FH. Phone 07700 900976. I look forward to hearing from you.",returns_refunds,normal,exchange,en,yes
+C0821,Solo ha llegado la mitad del pedido LH-591344. Falta el juego de toallas.,order_status,normal,partial_order,es,no
+C1101,"Hello team, Your courier left the box behind the bins. It was not there when I got home.",delivery,normal,left_unattended,en,no
+C0190,"Hi there, My parcel shows 'out for delivery' since 9 days ago. Is it lost? I have emailed twice already. If this is not fixed I will want my money back, but I would prefer it sorted. Thank you.",order_status,normal,tracking_stuck,en,no
+C1296,"To whom it may concern, The driver left my storage boxes in the shared hallway without ringing the bell. I paid extra for a timed slot. If this is not fixed I will want my money back, but I would prefer it sorted. Regards",delivery,normal,left_unattended,en,no
+C1328,"HI, YOU COLLECTED THE WARDROBE BUT THE MONEY HAS NOT COME BACK.",returns_refunds,normal,refund_delay,en,no
+C1774,"Hello, It has been 2 days and order LH-865949 stil has not left the warehouse. Your chat bot was no help. This is not the first time. By the way, my loyalty points did not show either, but that can wait. Regards",order_status,normal,not_shipped,en,no
+C1089,"Hi there, The bed frame is the wrong size. Can I exchange it for the larger one? Thanks.",returns_refunds,normal,exchange,en,no
+C0422,"To whom it may concern, My new vacuum cleaner makes a loud grinding noise and then cuts out. Thank you.",product_fault,normal,appliance_fault,en,no
+C1605,"Good morning, My coffee table was delivered with a cracked panel. It was clearly dropped. I called yesterday and was on hold for 40 minutes. I am a long-standing customer.",delivery,normal,damaged_in_transit,en,no
+C0350,My bedside lamp was meant to arrive 9 days ago and it still has not turned up. I have photos if you need them. Please get back to me.,delivery,normal,late_delivery,en,no
+C0899,What time does the Riverside store open on Sundays? Thank you.,other,normal,store_question,en,no
+C0456,"To whom it may concern, I returned the coffee machine 3 weeks ago and I still have not had my refund. Can someone look into this?",returns_refunds,normal,refund_delay,en,no
+C1323,"Hi, I returned the dishwasher 4 weeks ago and I still have not had my refund. Nobody has contacted me.",returns_refunds,normal,refund_delay,en,no
+C1651,El enlace de seguimiento da error. No sé dónde está mi colchón. Un saludo.,order_status,normal,tracking_stuck,es,no
+C1662,"To whom it may concern, I ordered a storage boxes 7 days ago and it still says 'processing'. When will it ship? Can someone look into this?",order_status,normal,not_shipped,en,no
+C1050,"Good morning, My order has not moved since I placed it. Is the washing machine actually in stock? I ordered it on the website. Can someone look into this?",order_status,normal,not_shipped,en,no
+C1291,The wardrobe arrived today with a deep dent in the side. The box was crushed. There is broken glass in the box and I have small children in the house. Nobody has contacted me.,delivery,urgent,damaged_in_transit,en,no
+C1194,"Hi there, My loyalty points from order LH-619858 have not been added.",other,normal,loyalty_points,en,no
+C1391,"Hello, My order came without the bookcase. The packing slip lists it but it is not in the box. Nobody has contacted me. You can reach me on 07700 900221. Thanks.",order_status,normal,partial_order,en,yes
+C0249,I was promised delivery of my dishwasher last week. Nothing has arrived at LK9 1HD. My mother comes out of hospital tomorrow and it has to be in place before then. Thank you.,delivery,urgent,late_delivery,en,no
+C0800,"Hi there, Delivery for order LH-832023 keeps slipping. First Tuesday, then Friday, now no date at all.",delivery,normal,late_delivery,en,no

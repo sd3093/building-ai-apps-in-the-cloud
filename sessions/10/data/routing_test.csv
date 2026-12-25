@@ -1,0 +1,81 @@
+id,text,category,urgency
+C0603,"Hi there, Second time the driver has missed the slot for my fridge freezer. The app says 'attempted' but nobody knocked. I have photos if you need them. I ordered it on the website.",delivery,normal
+C0497,"Hi, I need to arrange collection of a electric oven I want to return. Nobody answers the returns line. Nobody has contacted me. Thank you.",returns_refunds,normal
+C0246,The wardrobe has a split in the wood along the back. I only noticed when I unwrapped it. I am a long-standing customer. Thank you.,product_fault,normal
+C1533,"Good morning, I would like to swap the washing machine for a different colour. Is that possible? Thanks.",returns_refunds,normal
+C0260,"Hello team, The member of staff at Larkfield Central was so helpful choosing a tumble dryer. Please pass on my thanks. Regards",other,normal
+C0092,"Hi there, It has been 3 days and order LH-467200 still has not left the warehouse. Nobody has contacted me. I look forward to hearing from you.",order_status,normal
+C0323,I was promised delivery of my microwave last week. Nothing has arrived at LK4 2AD. Can someone look into this?,delivery,normal
+C1746,"The driver left my set of pans in the shared hallway without ringing the bell. The confirmation email is attached. Yuki Okafor, 20 Orchard Road, LK4 2FJ. Phone 07700 900729.",delivery,normal
+C0013,"To whom it may concern, The dishwasher was left outside the wrong flat at LK9 1FJ. A neighbour found it two days later. I paid extra for a timed slot. I look forward to hearing from you.",delivery,normal
+C1801,"Hello, I asked for a returns label 2 days ago and have not received one. Order number LH-730943. I have emailed twice already. Regards",returns_refunds,normal
+C0250,"Good morning, My loyalty points from order LH-862413 have not been added. Thanks.",other,normal
+C0131,My order has not moved since I placed it. Is the storage boxes actually in stock? I am a long-standing customer.,order_status,normal
+C0309,"Hi there, Nobody came during my delivery window. No call, no text, nothing. I have emailed twice already. I look forward to hearing from you.",delivery,normal
+C1480,"hi there, the tracking link for my wall shelf shows an error. i cannot see where it is. i called yesterday and was on hold for 40 minutes. i look forward to hearing from you.",order_status,normal
+C0203,"Hi there, My order came without the tumble dryer. The packing slip lists it but it is not in the box. I am a long-standing customer.",order_status,normal
+C1171,The delivery of order LH-637517 was booked for this morning and the van never arrived at LK12 3FJ. I paid extra for a timed slot. Thanks.,delivery,normal
+C0468,Order LH-107622 is now 2 days late. The delivery date has been moved twice. I look forward to hearing from you.,delivery,normal
+C0235,"Hi there, The kettle is missing the power cable. We have a newborn at home and need it working today. Nobody has contacted me. Please get back to me.",product_fault,urgent
+C1140,"Good morning, Your courier left the box behind the bins. It was not there when I got home. Order number LH-683761.",delivery,normal
+C1433,The set of curtains I ordered is late again. This is the second new date you have given me. I have photos if you need them. Can someone look into this?,delivery,normal
+C1441,The tracking for order LH-732548 has said 'at depot' for 3 days. Can someone look into this?,order_status,normal
+C0077,"Hello team, The microwave is the wrong size. Can I exchange it for the larger one? Thank you.",returns_refunds,normal
+C1937,"To whom it may concern, My new washing machine makes a loud grinding noise and then cuts out. Your chat bot was no help. The confirmation email is attached. Thanks.",product_fault,normal
+C1723,My parcel was left on the doorstep in the rain. Order LH-882635. I ordered it on the website. Thank you.,delivery,normal
+C1342,"Hello team, Nobody came during my delivery window. No call, no text, nothing. Your chat bot was no help. I look forward to hearing from you.",delivery,normal
+C0378,The tracking for order LH-869131 has said 'at depot' for 5 days. I have emailed twice already. Can someone look into this?,order_status,normal
+C1432,Only half of order LH-133567 has arrived. The storage boxes is missing. I called yesterday and was on hold for 40 minutes. Can someone look into this?,order_status,normal
+C0613,"To whom it may concern, It has been 2 days and order LH-160495 still has not left the warehouse. I have emailed twice already. Regards",order_status,normal
+C0017,"Hi there, My new tumble dryer makes a loud grinding noise and then cuts out. I ordered it on the website. By the way, my loyalty points did not show either, but that can wait. Please get back to me.",product_fault,normal
+C1013,"To whom it may concern, Your courier left the box behind the bins. It was not there when I got home. I ordered it on the website.",delivery,normal
+C1690,Any update on when my set of curtains will be sent? I paid 3 days ago.,order_status,normal
+C1567,"Good morning, What time does the Riverside store open on Sundays? Can someone look into this?",other,normal
+C1694,"Hi, The tracking link for my dishwasher shows an error. I cannot see where it is. The confirmation email is attached. By the way, my loyalty points did not show either, but that can wait.",order_status,normal
+C1208,"Hi there, My tumble dryer was delivered with a cracked panel. It was clearly dropped. Your chat bot was no help. You can reach me on 07700 900464.",delivery,normal
+C1542,"Hello, The drawers on the chest of drawers do not close. The runners are bent. I am a long-standing customer. Regards",product_fault,normal
+C1408,"To whom it may concern, My parcel was left on the doorstep in the rain. Order LH-235859. I ordered it on the website. I have photos if you need them. Regards",delivery,normal
+C0750,Your courier left the box behind the bins. It was not there when I got home. Can someone look into this?,delivery,normal
+C1343,"I stayed in all day for the coffee machine delivery and nobody came. The slot was 8 to 12. I have photos if you need them. If this is not fixed I will want my money back, but I would prefer it sorted.",delivery,normal
+C1002,my set of pans was meant to arrive 4 days ago and it stil has not turned up. i called yesterday and was on hold for 40 minutes. thank you.,delivery,normal
+C0400,"Hi, The tracking link for my wall shelf shows an error. I cannot see where it is. Order number LH-420905. Please get back to me.",order_status,normal
+C1456,"Good morning, My washing machine was delivered with a cracked panel. It was clearly dropped. Can someone look into this?",delivery,normal
+C0933,"To whom it may concern, Second time the driver has missed the slot for my dining table. The app says 'attempted' but nobody knocked. This is not the first time. You can reach me on 07700 900533. Please get back to me.",delivery,normal
+C1545,"Hi there, Delivery for order LH-934660 keeps slipping. First Tuesday, then Friday, now no date at all. I have emailed twice already. Please call Elena Costa on 07700 900113 or email elena.costa86@example.com. Can someone look into this?",delivery,normal
+C0324,"To whom it may concern, I ordered a bedside lamp and a wall shelf. Only the wall shelf came. Is the rest on its way? Thank you.",order_status,normal
+C1294,"To whom it may concern, One box of two was delivered. The email says the order is complete, which it is not. I called yesterday and was on hold for 40 minutes. Please get back to me.",order_status,normal
+C0657,"To whom it may concern, Second time the driver has missed the slot for my wall shelf. The app says 'attempted' but nobody knocked. I paid extra for a timed slot.",delivery,normal
+C0639,I ordered a bed frame 2 days ago and it still says 'processing'. When will it ship? I ordered it on the website. Please get back to me.,order_status,normal
+C0493,my parcel shows 'out for delivery' since 5 days ago. is it lost? your chat bot was no help. nobody has contacted me. i look forward to hearing from you.,order_status,normal
+C0402,The drawers on the chest of drawers do not close. The runners are bent. I look forward to hearing from you.,product_fault,normal
+C0946,"Hello team, Your courier left the box behind the bins. It was not there when I got home. This is not the first time. If this is not fixed I will want my money back, but I would prefer it sorted. I look forward to hearing from you.",delivery,normal
+C0478,"To whom it may concern, Still waiting for the air fryer. The email said it would be here 9 days ago. I have emailed twice already. Thanks.",delivery,normal
+C1259,the member of staff at harbour point was so helpful choosing a microwave. please pass on my thanks.,other,normal
+C1725,"Hello team, Your driver did not show up for my delivery slot today. I waited the full four hours. I am a long-standing customer. Your chat bot was no help.",delivery,normal
+C0225,"To whom it may concern, My order came without the coffee machine. The packing slip lists it but it is not in the box. The missing item is the one we need tonight for our newborn. I called yesterday and was on hold for 40 minutes. Regards",order_status,urgent
+C1653,"Hi, The washing machine was left outside the wrong flat at LK9 1FF. A neighbour found it two days later.",delivery,normal
+C0079,"Hello team, The fabric on my new sofa is coming apart at the seam after 5 weeks. This is not the first time. If this is not fixed I will want my money back, but I would prefer it sorted. I look forward to hearing from you.",product_fault,normal
+C0601,I need to arrange collection of a air fryer I want to return. Nobody answers the returns line. This is not the first time. The confirmation email is attached. Thank you.,returns_refunds,normal
+C0410,"Good morning, The air fryer stopped working after 5 days. It will not switch on at all. Nobody has contacted me. I look forward to hearing from you.",product_fault,normal
+C1642,"to whom it may concern, i was promised delivery of my set of pans last week. nothing has arrived at lk9 1ja. i paid extra for a timed slot. if this is not fixed i will want my money back, but i would prefer it sorted.",delivery,normal
+C1236,"Hi, I was promised delivery of my bed frame last week. Nothing has arrived at LK4 2HG. We move house on Friday and will have nowhere to sleep without it. Your chat bot was no help. Regards",delivery,urgent
+C0764,"Hello, Where is my refund for order LH-628833? You confirmed the return on the 3rd. The confirmation email is attached. Please get back to me.",returns_refunds,normal
+C0411,"Hello team, I would like to swap the coffee machine for a different colour. Is that possible? Thanks.",returns_refunds,normal
+C1178,"Your courier left the box behind the bins. It was not there when I got home. I ordered it on the website. I called yesterday and was on hold for 40 minutes. If this is not fixed I will want my money back, but I would prefer it sorted. Thanks.",delivery,normal
+C1304,"Hello team, The display on my fridge freezer shows an error code and nothing happens. There is a burning smell and the plug got hot. I have unplugged it but please advise now. Can someone look into this?",product_fault,urgent
+C1684,"Hello team, The delivery photo shows a door that is not mine. Where is my kettle? I look forward to hearing from you.",delivery,normal
+C0192,"Hello, My order came without the storage boxes. The packing slip lists it but it is not in the box. The confirmation email is attached. Please get back to me.",order_status,normal
+C1397,My order has not moved since I placed it. Is the microwave actually in stock? This is not the first time. My email is rafael.tanaka13@example.com. Can someone look into this?,order_status,normal
+C0820,"Hi, The storage boxes I ordered is late again. This is the second new date you have given me. Order number LH-948859. Regards",delivery,normal
+C1447,"Hi there, The vacuum cleaner was left outside the wrong flat at LK2 8DA. A neighbour found it two days later. It is sitting in the rain as I type this and it is an electrical item. This is not the first time. Thank you.",delivery,urgent
+C0434,You collected the microwave but the money has not come back. This is not the first time. I look forward to hearing from you.,returns_refunds,normal
+C0263,there are no instructions and two panels are missing from the tv stand box. nobody has contacted me. your chat bot was no help. my email is yuki.costa68@example.com. thank you.,product_fault,normal
+C0413,The delivery of order LH-520899 was booked for this morning and the van never arrived at LK12 3BD. I am a long-standing customer. Can someone look into this?,delivery,normal
+C0057,"To whom it may concern, My loyalty points from order LH-142852 have not been added. I look forward to hearing from you.",other,normal
+C0965,The display on my tumble dryer shows an error code and nothing happens. The confirmation email is attached. Please call Grace Nowak on 07700 900153 or email grace.nowak97@example.com.,product_fault,normal
+C0826,can i exchange a sofa bought as a gift? i have the gift receipt. can someone look into this?,returns_refunds,normal
+C1287,"My order came without the bed frame. The packing slip lists it but it is not in the box. The confirmation email is attached. If this is not fixed I will want my money back, but I would prefer it sorted. Amara Okafor, 74 Kingfisher Drive, LK5 6GB. Phone 07700 900854. Thanks.",order_status,normal
+C0990,"Hello team, Order LH-476630 has not been dispatched. The website said it was in stock. I ordered it on the website. Order number LH-476630.",order_status,normal
+C0801,Your driver did not show up for my delivery slot today. I waited the full four hours. I am a carer and had to cancel a hospital visit to wait in. Your chat bot was no help. Nobody has contacted me.,delivery,urgent
+C0001,"Hello team, Return collection was booked for Monday and no one came. I am a long-standing customer. Regards",returns_refunds,normal
+C1768,"My parcel was left on the doorstep in the rain. Order LH-477773. This is not the first time. I paid extra for a timed slot. The tracking page never worked either, but that is a side issue. Can someone look into this?",delivery,normal

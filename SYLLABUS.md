@@ -351,8 +351,8 @@ Each project gives you a working starter with five weak pieces to improve, a bri
 *Starts in Session 6.* A transit authority's claims desk retypes every form by hand. Turn twenty forms (clean copies, scans and phone photos, some handwritten) into a tracker, with a list of the claims that need a person and why.
 
 - **You write:** the claim schema, the extraction prompt, amount and date clean-up, the follow-up rules, the accuracy check
-- **Done when:** every form is in the tracker, the accuracy report prints, and you have explained three failures you found and what you changed
-- **Optional:** your own documents, a comparison with a prebuilt model, rules that catch every problem form, the cost of 1,000 forms
+- **Done when:** all six checks pass, every form is in the tracker, the accuracy report prints, and you have explained three failures you found and what you changed
+- **Optional:** your own documents, the service's reading beside the model's, rules that catch every problem form, the cost of 1,000 forms
 
 ### Project 2: Resume and job-match coach
 

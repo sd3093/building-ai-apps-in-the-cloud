@@ -70,6 +70,14 @@ Your settings are saved in a file named `.env` at the top of the course folder. 
 | 3 | `triage.py`: a script that survives bad answers and reports accuracy and cost |
 | 4 | Your own Azure resource, and one task done by three different services |
 | 5 | Three ways to read a document, compared on twenty invoices and receipts |
+| 6 | A claims tracker with follow-up rules and a web app. Project 1 starts here |
+| 7 | A scoreboard: Azure's Language service against the model on 200 messages |
+| 8 | A feedback analyzer: themes, a brief with checked quotes, a dashboard |
+| 9 | Experiments that show how a language model works, and a second model to compare |
+| 10 | Six prompt techniques, each one measured on a development set and a test set |
+| 11 | A chat app with memory, a system prompt and streaming |
+| 12 | A guardrail: attacks on an assistant, four checks, and a before-and-after score |
+| 13 | An extractor with checked quotes, and an assistant that uses a tool |
 
 Each session folder holds:
 
@@ -80,7 +88,15 @@ Each session folder holds:
 | `data/` | The data the notebook reads. Session data is invented |
 | `README.md` | One page: what you build, the key concepts, what you need |
 
-Sessions 6 to 20 and Projects 1 to 3 arrive later in the course. When your instructor says they are out, run `python -m bootcamp update` in the terminal. It adds them and leaves your own work as it is.
+Sessions 14 to 20 and Projects 2 and 3 arrive later in the course. When your instructor says they are out, run `python -m bootcamp update` in the terminal. It adds them and leaves your own work as it is.
+
+## The projects
+
+| Project | You build | Starts in |
+|---|---|---|
+| `projects/1` | A claims tracker: twenty forms in, a tracker and a follow-up list out | Session 6 |
+
+Each project has five pieces for you to write, a brief in its `README.md`, and `check_project.py`, which tells you which pieces are done.
 
 ## Requests per minute
 
@@ -93,5 +109,7 @@ Sessions 3, 5, 6, 7 and 8 each include one larger run, of twelve to fifty reques
 ```
 .devcontainer/    the Codespace definition
 bootcamp/         the shared helper: from bootcamp import ask
-sessions/01 … 05  one folder per session
+sessions/01 … 13  one folder per session
+projects/1        project starters
+data/             the 2,000 invented complaints
 ```

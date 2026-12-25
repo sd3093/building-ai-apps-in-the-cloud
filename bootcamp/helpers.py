@@ -127,8 +127,9 @@ def read_date(text, month_first):
     "2026-03-04", "03/04/2026", "3/4/26", "March 4, 2026", "Mar 4 2026" and "4 March 2026" all work.
     For a date written with numbers only, you must say which comes first: month_first=True reads 03/04/2026
     as March 4 (United States), and month_first=False reads it as 3 April (most other countries).
+    A two-digit year is never read as a year that has not come yet: 3/4/26 is 2026, and 4/27/59 is 1959.
     """
-    from datetime import datetime
+    from datetime import date, datetime
     if text is None:
         return None
     text = " ".join(str(text).replace(",", " ").split())        # no commas, and single spaces
@@ -139,9 +140,12 @@ def read_date(text, month_first):
     with_names = ["%B %d %Y", "%b %d %Y", "%d %B %Y", "%d %b %Y"]
     for pattern in ["%Y-%m-%d"] + with_numbers + with_names:
         try:
-            return datetime.strptime(text, pattern).date().isoformat()
+            found = datetime.strptime(text, pattern).date()
         except ValueError:
-            pass                                                 # not written this way: try the next one
+            continue                                             # not written this way: try the next one
+        if "%y" in pattern and found.year > date.today().year:   # a two-digit year, read as a year still to come
+            found = found.replace(year=found.year - 100)         # so it is from the last century: 59 is 1959
+        return found.isoformat()
     return None
 
 

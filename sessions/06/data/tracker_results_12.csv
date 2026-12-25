@@ -1,0 +1,13 @@
+file,claimant_name,order_number,delivery_date,item,damage,amount_claimed,needs_a_person,why
+claim_01_clean.jpg,Daniel Bennett,LH-367614,2026-07-03,Set of 5 pans,Handles bent; the largest pan will not sit flat.,59.99,no,
+claim_02_clean.jpg,Grace Hughes,LH-477847,2026-05-11,Oak dining table,Scratches across the top surface and a chipped corner.,349.0,yes,amount over £300
+claim_03_hand_scan.jpg,Hassan Rahimi,LH-763665,2026-04-08,Washing machine WM-8,Deep dent in the front panel; door does not close.,144.5,no,
+claim_04_scan.jpg,Marcus Lindqvist,LH-102598,2026-05-30,Office chair,One armrest snapped off during unloading.,,yes,no amount claimed
+claim_05_photo.jpg,Elena Petrova,LH-145826,2026-06-25,Fridge freezer FF-310,Deep dent in the left side panel; door does not close.,329.0,yes,amount over £300
+claim_06_hand_photo.jpg,Owen Price,LH-213603,2026-03-14,"Wall shelf, white",Shelf split along its length.,9.38,no,
+claim_07_photo.jpg,Lucia Moreno,618739,2026-09-06,Bedside lamp,Glass shade shattered inside the box.,12.25,no,
+claim_08_scan.jpg,Yuki Tanaka,LH-718334,2026-08-28,Set of 5 pans,Handles bent; the largest pan will not sit flat.,30.0,no,
+claim_09_hand_scan.jpg,Tomasz Kowalski,LH-284457,2026-04-03,Bedside lamp,Shade crushed and the base cracked.,24.5,no,
+claim_10_photo.jpg,Fatima Haddad,LH-805766,2026-06-30,Set of 5 pans,Handles bent; the largest pan will not sit flat.,,yes,no amount claimed
+claim_11_photo.jpg,Amara Okafor,LH-853843,2026-03-30,Oak dining table,Scratches across the top surface and a chipped corner.,349.0,yes,amount over £300
+claim_12_hand_photo.jpg,Priya Sharma,LH-187760,2026-08-30,Washing machine WM-8,Deep dent in the front panel; door does not close.,289.0,no,
