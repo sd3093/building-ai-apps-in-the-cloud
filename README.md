@@ -44,7 +44,7 @@ To come back another day, go to [github.com/codespaces](https://github.com/codes
 |---|---|
 | `python -m bootcamp` | Checks your connection and says what to fix |
 | `python -m bootcamp setup` | Saves new settings: paste the line and press Enter |
-| `python -m bootcamp update` | Gets the sessions released since you last looked. Your own work is never replaced |
+| `python -m bootcamp update` | Gets the latest version of the course: new sessions, new projects and fixes. Your own work is never replaced. See [Getting updates](#getting-updates) |
 
 Your settings are saved in a file named `.env` at the top of the course folder. It stays on your machine and is never uploaded.
 
@@ -58,6 +58,33 @@ Your settings are saved in a file named `.env` at the top of the course folder. 
 | `No module named bootcamp` in the terminal, on your own computer | The terminal is not using the course's environment. Run `python3 install.py` (Windows: `py install.py`) |
 | The Codespace says it has stopped | Click **Restart codespace**. Nothing is lost |
 | A notebook or the README shows as a blank area, or you see `Error loading webview` | Your browser is blocking part of the editor. Open the Codespace in Chrome or Edge, in a normal window rather than a private or incognito one |
+
+## Getting updates
+
+New sessions, new projects and fixes are added to this page as the course goes on. Your Codespace, or the folder on your computer, does not change by itself. One command brings it up to date:
+
+1. Open your Codespace from [github.com/codespaces](https://github.com/codespaces). On your own computer, open the course folder in VS Code and choose **Terminal → New Terminal**.
+2. Click in the terminal at the bottom of the window, type this and press Enter:
+
+   ```
+   python -m bootcamp update
+   ```
+
+3. Run it again until it says `You already have everything that has been released.` When the course has renamed a folder, the first run brings the new folder and the second clears the old one.
+
+The command downloads the current course from GitHub and compares it with yours, file by file:
+
+| Your file | What happens |
+|---|---|
+| A file you do not have yet | It is added |
+| A file you have not changed | It is brought up to date |
+| A file you have changed, such as a notebook you ran or your project work | It is left exactly as it is. When the course has a newer version of it, the command says so and names the file |
+
+To get the course's version of a file you have changed, rename yours first, for example `lesson.ipynb` to `my-lesson.ipynb`, and run the update again. You then have both.
+
+Your settings in `.env` are not touched. The one folder that is always replaced is `bootcamp`, the course's own helper code.
+
+You do not need **Sync fork** on GitHub or `git pull`. Sync fork changes your copy on GitHub and not your Codespace, and `git pull` stops when you have run a notebook that the course has since changed.
 
 ## The sessions
 
@@ -88,7 +115,7 @@ Each session folder holds:
 | `data/` | The data the notebook reads. Session data is invented |
 | `README.md` | One page: what you build, the key concepts, what you need |
 
-Sessions 14 to 20 and Projects 2 and 3 arrive later in the course. When your instructor says they are out, run `python -m bootcamp update` in the terminal. It adds them and leaves your own work as it is.
+Sessions 14 to 20 and Projects 2 and 3 arrive later in the course. When your instructor says they are out, run `python -m bootcamp update` in the terminal. It adds them and leaves your own work as it is: see [Getting updates](#getting-updates).
 
 ## The projects
 

@@ -6,7 +6,6 @@ Ten weeks, twenty live sessions, three projects. You start with one call to a la
 
 | Instructor | Sohbet Dovranov |
 |---|---|
-| **When** | Tuesdays and Thursdays, 6:00–9:00 PM Eastern, from December 15, 2026. No class December 25 – January 1 |
 | **Who it is for** | Beginners. No programming, cloud or AI background needed |
 | **Where you work** | GitHub Codespaces, in your browser. You can also use VS Code on your own computer |
 | **Each session** | A concept deck, then a notebook that runs top to bottom and ends with something that works. The last step is yours: your own text, photo, question or rule |
@@ -14,31 +13,30 @@ Ten weeks, twenty live sessions, three projects. You start with one call to a la
 
 ## Schedule
 
-| Week | Session | Date | Topic | Project |
-|---|---|---|---|---|
-| 1 | [1](#session-1-your-first-ai-call) | Tue, Dec 15 | Your first AI call | |
-| 1 | [2](#session-2-triage-fifty-complaints) | Thu, Dec 17 | Triage fifty complaints | |
-| 2 | [3](#session-3-from-one-call-to-a-reliable-workflow) | Tue, Dec 22 | From one call to a reliable workflow | |
-| 2 | [4](#session-4-your-own-resource-and-the-right-service-for-the-job) | Thu, Dec 24 | Your own resource, and the right service for the job | |
-| | | Dec 25 – Jan 1 | *Holiday break* | |
-| 3 | [5](#session-5-three-ways-to-read-a-document) | Tue, Jan 5 | Three ways to read a document | |
-| 3 | [6](#session-6-a-claims-tracker) | Thu, Jan 7 | A claims tracker | **Project 1 starts** |
-| 4 | [7](#session-7-service-or-model-measuring-customer-language) | Tue, Jan 12 | Service or model? Measuring customer language | |
-| 4 | [8](#session-8-a-feedback-analyzer) | Thu, Jan 14 | A feedback analyzer | |
-| 5 | [9](#session-9-how-language-models-work-and-choosing-one) | Tue, Jan 19 | How language models work, and choosing one | |
-| 5 | [10](#session-10-prompt-engineering-with-accuracy-as-the-judge) | Thu, Jan 21 | Prompt engineering, with accuracy as the judge | |
-| 6 | [11](#session-11-conversations-streaming-and-a-chat-app) | Tue, Jan 26 | Conversations, streaming and a chat app | |
-| 6 | [12](#session-12-responsible-ai-in-practice) | Thu, Jan 28 | Responsible AI in practice | |
-| 7 | [13](#session-13-structured-outputs-tools-and-conversation-design) | Tue, Feb 2 | Structured outputs, tools and conversation design | |
-| 7 | [14](#session-14-the-resume-and-job-match-coach) | Thu, Feb 4 | The resume and job-match coach | **Project 2 starts** |
-| 8 | [15](#session-15-embeddings-and-vector-search) | Tue, Feb 9 | Embeddings and vector search | |
-| 8 | [16](#session-16-azure-ai-search) | Thu, Feb 11 | Azure AI Search | |
-| 9 | [17](#session-17-ingestion-reading-and-chunking) | Tue, Feb 16 | Ingestion: reading and chunking | |
-| 9 | [18](#session-18-answers-with-sources) | Thu, Feb 18 | Answers with sources | |
-| 10 | [19](#session-19-the-policy-assistant) | To be confirmed | The policy assistant | **Project 3 starts** |
-| 10 | [20](#session-20-showcase-tools-cost-and-clean-up) | To be confirmed | Showcase: tools, cost and clean-up | **Project 3 demo** |
+| Week | Session | Topic | Project |
+|---|---|---|---|
+| 1 | [1](#session-1-your-first-ai-call) | Your first AI call | |
+| 1 | [2](#session-2-triage-fifty-complaints) | Triage fifty complaints | |
+| 2 | [3](#session-3-from-one-call-to-a-reliable-workflow) | From one call to a reliable workflow | |
+| 2 | [4](#session-4-your-own-resource-and-the-right-service-for-the-job) | Your own resource, and the right service for the job | |
+| 3 | [5](#session-5-three-ways-to-read-a-document) | Three ways to read a document | |
+| 3 | [6](#session-6-a-claims-tracker) | A claims tracker | **Project 1 starts** |
+| 4 | [7](#session-7-service-or-model-measuring-customer-language) | Service or model? Measuring customer language | |
+| 4 | [8](#session-8-a-feedback-analyzer) | A feedback analyzer | |
+| 5 | [9](#session-9-how-language-models-work-and-choosing-one) | How language models work, and choosing one | |
+| 5 | [10](#session-10-prompt-engineering-with-accuracy-as-the-judge) | Prompt engineering, with accuracy as the judge | |
+| 6 | [11](#session-11-conversations-streaming-and-a-chat-app) | Conversations, streaming and a chat app | |
+| 6 | [12](#session-12-responsible-ai-in-practice) | Responsible AI in practice | |
+| 7 | [13](#session-13-structured-outputs-tools-and-conversation-design) | Structured outputs, tools and conversation design | |
+| 7 | [14](#session-14-the-resume-and-job-match-coach) | The resume and job-match coach | **Project 2 starts** |
+| 8 | [15](#session-15-embeddings-and-vector-search) | Embeddings and vector search | |
+| 8 | [16](#session-16-azure-ai-search) | Azure AI Search | |
+| 9 | [17](#session-17-ingestion-reading-and-chunking) | Ingestion: reading and chunking | |
+| 9 | [18](#session-18-answers-with-sources) | Answers with sources | |
+| 10 | [19](#session-19-the-policy-assistant) | The policy assistant | **Project 3 starts** |
+| 10 | [20](#session-20-showcase-tools-cost-and-clean-up) | Showcase: tools, cost and clean-up | **Project 3 demo** |
 
-Dates from January on are planned and can move. Your Codecademy dashboard has the final date, time and Zoom link for every session.
+Your Codecademy dashboard has the date, time and Zoom link for every session.
 
 Sessions are added to the course as we go. When a new one is out, run `python -m bootcamp update` in the terminal to get it.
 
