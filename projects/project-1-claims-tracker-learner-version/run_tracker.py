@@ -1,12 +1,14 @@
-"""Read every form into the tracker, then print the accuracy report and how your rules did.
+"""Read every form into the tracker, then print the accuracy report, how your rules did, and the follow-up list.
 
     python run_tracker.py          # all twenty forms in data/forms
     python run_tracker.py 3        # the first three forms only
 
 Supplied: you do not need to change it. It calls the five pieces in claims.py, so it
 improves as they do. Answers are cached: a form is only read again when your schema or
-your prompt changes.
+your prompt changes. It saves what it finds in the outputs folder: tracker.csv, accuracy.csv,
+follow_up.csv, and results.json, which check_project.py reads.
 """
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -17,7 +19,17 @@ import claims
 from bootcamp import missed
 
 HERE = Path(__file__).parent
-FORMS = HERE / "data" / "forms"          # to read forms of your own, put them in a folder and name it here
+DATA = HERE / "data"
+if not DATA.is_dir():                    # the instructor version keeps no data of its own: it reads the learner version's
+    DATA = HERE.parent / HERE.name.replace("-instructor-version", "-learner-version") / "data"
+FORMS = DATA / "forms"                   # to read forms of your own, put them in a folder and name it here
+
+
+def urgent_first(row):
+    """Where a row goes in the follow-up list: urgent claims before the others."""
+    if row.get("urgency") == "urgent":
+        return 0
+    return 1
 
 
 def tracker_row(path, claim):
@@ -134,6 +146,39 @@ def main():
         for line in not_caught:
             print("  ", line)
         print("  ", also_sent, "of", without_problem, "forms with no known problem were also sent to a person")
+
+    # 5. The follow-up list for the claims desk: the claims that need a person, urgent ones first
+    listed = []
+    for row in rows:
+        if row["needs_a_person"] == "yes":
+            listed.append(row)
+    listed.sort(key=urgent_first)
+    print()
+    print("FOLLOW-UP LIST")
+    for row in listed:
+        print("  ", row["file"], "|", row.get("urgency") or "no urgency yet", "|", row.get("category") or "no category yet", "|", row["why"])
+        if row.get("summary"):
+            print("      ", row["summary"])
+    pd.DataFrame(listed).to_csv(HERE / "outputs" / "follow_up.csv", index=False)
+
+    # 6. The numbers check_project.py reads
+    right = {}                                      # field -> the number of forms on which it was right
+    for field in fields:
+        right[field] = int(table[field].sum())
+    with_summary = 0
+    longest = 0
+    for row in rows:
+        words = len(str(row.get("summary") or "").split())
+        if words:
+            with_summary += 1
+        if words > longest:
+            longest = words
+    made_with = hashlib.md5((HERE / "claims.py").read_bytes()).hexdigest()     # so the checker can tell an old run from a new one
+    results = {"made_with": made_with, "forms": len(rows), "scored": len(scores), "right": right,
+               "problem_forms": with_problem, "caught": caught,
+               "clean_forms": without_problem, "clean_sent": also_sent, "with_summary": with_summary,
+               "longest_summary": longest}
+    (HERE / "outputs" / "results.json").write_text(json.dumps(results, indent=1))
 
 
 if __name__ == "__main__":          # run only when you start this file yourself, not when app.py imports it

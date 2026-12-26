@@ -1,7 +1,8 @@
 """Project 1: the claims tracker. This file holds the five pieces you write.
 
 Each piece below works, but only just. Your job is to make each one good enough
-for a real claims desk. Run `python check_project.py` at any time to see where you stand.
+for a real claims desk. Part 1 of the brief gets all five working, and Parts 2 and 3
+come back to them. Run `python check_project.py` at any time to see where you stand.
 """
 from typing import Optional
 
@@ -14,6 +15,11 @@ from bootcamp import ask, days_between, read_date, same_number, same_text
 # Three fields are a start. Open a form in data/forms and add the fields a
 # claims desk needs: who is claiming, what happened, every amount, and whether
 # it was signed. Keep these three names: the supplied files use them.
+#
+# Part 3 of the brief adds three more fields. Give them these exact names:
+#   category   the team that handles the claim: "road", "on_board" or "station"
+#   urgency    "urgent" or "normal"
+#   summary    one sentence for the colleague who picks the claim up
 # ---------------------------------------------------------------------------
 
 
@@ -108,7 +114,8 @@ def review_reasons(claim):
 #   same_text(a, b)     True when two texts match, whatever their capitals, spaces and punctuation
 #   same_number(a, b)   True when two amounts match to the cent, or both are missing
 # `truth` is the answer key's entry for the form. Open data/answer_key.json
-# to see the names it uses.
+# to see the names it uses. Part 3 adds category and urgency to this check:
+# the answer key holds both.
 # ---------------------------------------------------------------------------
 
 

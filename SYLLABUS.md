@@ -344,31 +344,43 @@ Sessions are added to the course as we go. When a new one is out, run `python -m
 
 ## Projects
 
-Each project gives you a working starter with five weak pieces to improve, a brief, and `check_project.py`, which tells you which pieces are done. Most of the work is deciding and describing: a schema, a prompt, a rule, a test question. The Python you write is a few lines at a time, and the course helper does the hard parts. Each brief ends with an optional "Take it further" list for anyone who wants more.
+Each project has five parts. Part 1 is a working starter with five weak pieces to improve. Parts 2 to 5 take it to something you could hand over: targets to reach and measure, one more skill from earlier sessions, a decision about method and cost, and your own material with a short demo. Each project comes with a brief, a report to fill in, and `check_project.py`, which tells you what is done in every part. Most of the work is deciding and describing: a schema, a prompt, a rule, a test question, a sentence about what the numbers mean. The Python you write is a few lines at a time, and the course helper does the hard parts. Each brief ends with an optional "Take it further" list for anyone who wants more.
 
 ### Project 1: Claims tracker
 
 *Starts in Session 6.* A transit authority's claims desk retypes every form by hand. Turn twenty forms (clean copies, scans and phone photos, some handwritten) into a tracker, with a list of the claims that need a person and why.
 
-- **You write:** the claim schema, the extraction prompt, amount and date clean-up, the follow-up rules, the accuracy check
-- **Done when:** all six checks pass, every form is in the tracker, the accuracy report prints, and you have explained three failures you found and what you changed
-- **Optional:** your own documents, the service's reading beside the model's, rules that catch every problem form, the cost of 1,000 forms
+- **Part 1, a working tracker:** the claim schema, the extraction prompt, amount and date clean-up, the follow-up rules, the accuracy check
+- **Part 2, good enough to trust:** seven fields right on at least 18 of the 20 forms, all eight problem forms caught, and a line in your report for each change that moved a number
+- **Part 3, sort and brief:** the team that handles each claim, its urgency, and a one-sentence summary for a colleague
+- **Part 4, service or model, and cost:** three forms read both ways, and the price of 1,000 forms a month
+- **Part 5, your own documents and a demo:** three documents of your own, then two minutes to show your tracker
+- **Done when:** all nineteen checks pass and your report says what you changed, what still fails, which way of reading you would choose, what it costs and what your own documents showed
+- **Optional:** every field right on every form, sorting in a second call, a note on what to look at first, a batch of your own with its answer key
 
 ### Project 2: Resume and job-match coach
 
 *Starts in Session 14.* Check a resume against a job posting, requirement by requirement, with evidence, a score a person can follow, and rewrites that invent nothing.
 
-- **You write:** the requirements schema, the evidence-matching prompt, the quote check, the score, the rewrite prompt
-- **Done when:** it runs on your own resume and a real posting, every quote is verified or marked as not found, and you can show a case where keyword matching failed and the model did not
-- **Optional:** a second posting, required against preferred, a follow-up chat, a test of your safeguard
+- **Part 1, a working coach:** the requirements schema, the evidence-matching prompt, the quote check, the score, the rewrite prompt
+- **Part 2, a report you can trust:** your scores put all six sample pairs in the order a careful reader did, and your report has a line for each change that moved a result
+- **Part 3, a coach that cannot be told what to say:** contact details stay out of the model, and a sentence planted in a resume does not move the score
+- **Part 4, which model, and cost:** the six pairs with two models, and the price of 100 reports
+- **Part 5, your own resume and a demo:** your resume against two real postings, then two minutes to show your coach
+- **Done when:** all seventeen checks pass and your report says what you changed, what the coach still gets wrong, what the safeguard tests showed, which model you would use and what you learned about your own resume
+- **Optional:** a question before each rewrite, a follow-up chat, harder planted sentences of your own, a sample pair of your own
 
 ### Project 3: Policy assistant (capstone)
 
 *Starts in Session 19, presented in Session 20.* Build an assistant that answers from two real government guides, 181 pages in all. It cites the page, says so when the guides do not hold the answer, and comes with a scorecard.
 
-- **You write:** the choice of chunking, the retrieval, the grounded prompt, fifteen test questions, the checks
-- **Done when:** all five pieces pass, your scorecard runs on your own questions, you can explain one failure, and the app answers one question and declines another
-- **Optional:** put the app on the web, search one guide at a time, handle follow-up questions, give the assistant a tool
+- **Part 1, a working assistant:** the choice of chunking, the retrieval, the grounded prompt, fifteen test questions, the checks
+- **Part 2, better than where it started:** at least four scored runs on two cuts and two ways of retrieving, the best one kept, and three failures named as retrieval or generation
+- **Part 3, follow-up questions:** a prompt that makes a follow-up into a question the search can use, tested on three of your own
+- **Part 4, which model, and cost:** your questions with two models, and the price of 1,000 questions a month
+- **Part 5, hand it over:** the one-page report from Session 20, finished, and two minutes to show your assistant
+- **Done when:** all sixteen checks pass, your scorecard runs on your own questions, and the app answers a question, follows a follow-up and declines a question the guides cannot answer
+- **Optional:** put the app on the web, search one guide at a time, a colleague's questions, give the assistant a tool
 
 ---
 

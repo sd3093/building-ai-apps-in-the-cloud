@@ -94,9 +94,9 @@ Sessions 14 to 20 and Projects 2 and 3 arrive later in the course. When your ins
 
 | Project | You build | Starts in |
 |---|---|---|
-| `projects/1` | A claims tracker: twenty forms in, a tracker and a follow-up list out | Session 6 |
+| `projects/project-1-claims-tracker-learner-version` | A claims tracker: twenty forms in, a tracker and a follow-up list out | Session 6 |
 
-Each project has five pieces for you to write, a brief in its `README.md`, and `check_project.py`, which tells you which pieces are done.
+Each project has five parts. The first is five pieces for you to write. The others take what you built to a standard you can measure, add one more skill from earlier sessions, weigh the method and the cost, and end with your own material and a short demo. The brief is in the project's `README.md`, `report.txt` is where you write up what you found, and `check_project.py` tells you what is done in each part.
 
 ## Requests per minute
 
@@ -110,6 +110,6 @@ Sessions 3, 5, 6, 7 and 8 each include one larger run, of twelve to fifty reques
 .devcontainer/    the Codespace definition
 bootcamp/         the shared helper: from bootcamp import ask
 sessions/01 … 13  one folder per session
-projects/1        project starters
+projects/         one folder per project: the learner version is the one you work in
 data/             the 2,000 invented complaints
 ```

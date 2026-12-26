@@ -1,0 +1,35 @@
+PROJECT 1 REPORT: THE CLAIMS TRACKER
+
+Write under each heading, in plain sentences. Lines that start with > are instructions: leave them
+where they are and write below them. python check_project.py reads this file.
+
+
+== 1. WHAT I CHANGED, AND WHAT IT DID ==
+> Part 2. One line for each change that moved a number: what was wrong, what you changed, and the
+> number before and after. At least three lines.
+
+
+== 2. WHAT THE TRACKER STILL GETS WRONG ==
+> Parts 2 and 3. Which fields or forms still fail, and what a person at the claims desk must still
+> check by hand. At least 30 words.
+
+
+== 3. SERVICE OR MODEL ==
+> Part 4. What the layout service gave you on your three forms, what it could not give you, and
+> which of the two you would build this tracker on, and why. At least 40 words.
+
+
+== 4. WHAT IT COSTS ==
+> Part 4. The cost of reading 1,000 forms a month, in dollars, and how you worked it out from the
+> prices you printed. At least 20 words.
+
+
+== 5. MY OWN DOCUMENTS ==
+> Part 5. What happened when your tracker read three documents of your own: which fields survived a
+> layout they were not written for, which did not, and the one change that would help most.
+> At least 40 words.
+
+
+== 6. MY TWO-MINUTE DEMO ==
+> Part 5. The three things you will show, in order, one on each line.
+

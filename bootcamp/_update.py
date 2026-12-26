@@ -3,7 +3,8 @@
     python -m bootcamp update
 
 It downloads the current course and adds what you do not have yet. A file that you have changed, such as a
-notebook you have run, is never replaced.
+notebook you have run, is never replaced. When the course moves or drops a file, your copy of the old one is
+removed only if you never changed it.
 """
 from __future__ import annotations
 
@@ -38,8 +39,8 @@ def address(info: dict) -> str:
     return f"https://github.com/{info['repo']}/archive/refs/heads/{info.get('branch', 'main')}.zip"
 
 
-def _numbers(paths: list[str], kind: str) -> list[int]:
-    return sorted({int(found.group(1)) for path in paths if (found := re.match(rf"{kind}/(\d+)/", path))})
+def _numbers(paths: list[str], pattern: str) -> list[int]:
+    return sorted({int(found.group(1)) for path in paths if (found := re.match(pattern, path))})
 
 
 def _span(numbers: list[int]) -> str:
@@ -86,15 +87,44 @@ def update(source: str | None = None, folder: Path = REPO, say=print, install=Tr
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
 
-    sessions, projects = _numbers(added, "sessions"), _numbers(added, "projects")
+    # Files the course has moved or dropped since an earlier release. Yours go only if they are exactly as released.
+    removed, left = [], []
+    record = top + "bootcamp/release.json"
+    retired = json.loads(archive.read(record)).get("retired", {}) if record in archive.namelist() else {}
+    for path, was in retired.items():
+        target = Path(folder) / path
+        if path.startswith(YOURS) or not target.is_file():
+            continue
+        if fingerprint(target.read_bytes()) != was:
+            left.append(path)                        # you changed it, so it stays where it is
+            continue
+        target.unlink()
+        removed.append(path)
+        parent = target.parent
+        while parent != Path(folder) and not any(parent.iterdir()):      # a folder left empty goes too
+            parent.rmdir()
+            parent = parent.parent
+
+    sessions = _numbers(added, r"sessions/(\d+)/")
+    projects = _numbers(added, r"projects/project-(\d+)-[^/]*-learner-version/")
+    finished = _numbers(added, r"projects/project-(\d+)-[^/]*-instructor-version/")
     if sessions:
         say(f"New: Session{'s' if len(sessions) > 1 else ''} {_span(sessions)}")
     if projects:
         say(f"New: Project{'s' if len(projects) > 1 else ''} {_span(projects)}")
+    if finished:
+        say(f"New: the instructor's finished version of Project{'s' if len(finished) > 1 else ''} {_span(finished)}")
     if added or replaced:
         say(f"{len(added)} file{'' if len(added) == 1 else 's'} added, {len(replaced)} brought up to date.")
-    else:
+    elif not removed:
         say("You already have everything that has been released.")
+    if removed:
+        say(f"{len(removed)} file{'' if len(removed) == 1 else 's'} from an earlier layout of the course "
+            f"{'was' if len(removed) == 1 else 'were'} removed. You had not changed {'it' if len(removed) == 1 else 'any of them'}.")
+    if left:
+        say(f"The course has moved or dropped {len(left)} file{'' if len(left) == 1 else 's'} that you have changed, so "
+            f"{'it is' if len(left) == 1 else 'they are'} still where you left {'it' if len(left) == 1 else 'them'}: "
+            + ", ".join(left[:4]) + (" and others" if len(left) > 4 else "") + ".")
     if kept:
         one = len(kept) == 1
         say(f"{len(kept)} file{' has' if one else 's have'} a newer version, but you have changed "
@@ -105,4 +135,4 @@ def update(source: str | None = None, folder: Path = REPO, say=print, install=Tr
         say("The list of packages changed. Installing...")
         subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", "--disable-pip-version-check",
                         "-r", str(Path(folder) / "requirements.txt")], check=False)
-    return {"added": added, "replaced": replaced, "kept": kept}
+    return {"added": added, "replaced": replaced, "kept": kept, "removed": removed, "left": left}

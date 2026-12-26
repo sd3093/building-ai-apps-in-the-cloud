@@ -16,7 +16,7 @@ __pycache__/
 outputs/
 
 # Your own resume and postings for Project 2 stay in your Codespace
-projects/2/my/
+projects/*/my/
 
 # OS
 .DS_Store

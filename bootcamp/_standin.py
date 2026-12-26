@@ -158,6 +158,11 @@ def _fill(schema, text: str, known: dict) -> dict:
 def _coach(schema, prompt: str):
     """Answers for the resume coach in Project 2: requirements from a posting, evidence and rewrites from a resume."""
     fields = getattr(schema, "model_fields", {})
+    # a list asked for as schema=list[Requirement] arrives wrapped, with its records in one field called items
+    listed = {"ListOfRequirement": "requirements", "ListOfMatch": "matches", "ListOfRewrite": "rewrites"}.get(
+        getattr(schema, "__name__", ""))
+    if listed and "items" in fields:
+        fields = {listed: fields["items"]}
     resume = prompt.rsplit("RESUME:", 1)[1].strip("# \n") if "RESUME:" in prompt else ""
     lines = [line.strip(" •-") for line in resume.splitlines()]
     words = lambda text: set(re.findall(r"[a-z]{4,}", text.lower()))
@@ -166,7 +171,7 @@ def _coach(schema, prompt: str):
         posting = prompt.rsplit("POSTING:", 1)[1]
         posting = posting.split("CONDITIONS OF EMPLOYMENT", 1)[-1]
         bullets = [line.strip()[2:] for line in posting.splitlines() if line.strip().startswith("- ")]
-        return {"requirements": [_fill(inner, bullet, {"text": bullet}) for bullet in bullets[:12]]}
+        return {"items" if listed else "requirements": [_fill(inner, bullet, {"text": bullet}) for bullet in bullets[:12]]}
     if "matches" in fields and resume:
         matches = []
         for number, requirement in re.findall(r"^(\d+)\. (.+)$", prompt.split("RESUME:")[0], re.M):
@@ -180,11 +185,12 @@ def _coach(schema, prompt: str):
         quoted = [match for match in matches if match["quote"]]
         if len(quoted) >= 3:
             quoted[-1]["quote"] += " and led a team of twelve"   # one invented quote, so that the quote check has work to do
-        return {"matches": matches}
+        return {"items" if listed else "matches": matches}
     if "rewrites" in fields and resume:
         long_lines = [line for line in lines if len(line.split()) >= 8]
-        return {"rewrites": [{"original": line, "rewritten": line.rstrip(".") + ", described in the posting's terms.",
-                              "why": "stand-in suggestion"} for line in long_lines[2:4]]}
+        return {"items" if listed else "rewrites": [
+            {"original": line, "rewritten": line.rstrip(".") + ", described in the posting's terms.",
+             "why": "stand-in suggestion"} for line in long_lines[2:4]]}
     return None
 
 
@@ -221,6 +227,10 @@ def _grounded(prompt: str) -> str | None:
 
 
 def _free_text(prompt: str, subject: str, history: list[str]) -> str:
+    if "EARLIER QUESTION:" in prompt and "FOLLOW-UP:" in prompt:      # Project 3, Part 3: a follow-up made into a full question
+        earlier = prompt.split("EARLIER QUESTION:", 1)[1].split("FOLLOW-UP:", 1)[0].strip()
+        follow_up = prompt.rsplit("FOLLOW-UP:", 1)[1].strip()
+        return f"{earlier.rstrip('?')}, {follow_up[:1].lower()}{follow_up[1:]}"
     grounded = _grounded(prompt)
     if grounded is not None:
         return grounded
@@ -371,6 +381,7 @@ def fake_analyze(text: str, kind: str) -> dict:
     if kind in ("pii", "entities"):
         found = [{"text": hit, "category": category} for pattern, category in [
             (r"[\w.]+@[\w.]+\.\w+", "Email"), (r"\b07\d{3} \d{6}\b", "PhoneNumber"),
+            (r"\(\d{3}\) \d{3}-\d{4}", "PhoneNumber"),            # a United States number, as on the Project 2 resumes
             (r"\bLH-\d{6}\b", "OrderNumber" if kind == "entities" else "Other")] for hit in re.findall(pattern, text)]
         if kind == "entities":
             return {"entities": found}

@@ -10,10 +10,9 @@ import pandas as pd
 import streamlit as st
 
 import claims
-from run_tracker import tracker_row
+from run_tracker import FORMS, tracker_row
 
 HERE = Path(__file__).parent
-FORMS = HERE / "data" / "forms"
 UPLOADS = HERE / "outputs" / "uploads"
 
 st.set_page_config(page_title="Claims tracker", layout="wide")

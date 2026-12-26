@@ -12,7 +12,7 @@ from pathlib import Path
 
 from . import LIBRARY, REPO
 
-PROJECT3 = REPO / "projects" / "3"
+PROJECT3 = REPO / "projects" / "project-3-policy-assistant-learner-version"
 
 # Each Project 3 cut: (size of a piece in words, words repeated from the piece before). None keeps the whole page.
 PROJECT3_CUTS = {"p3-page": None, "p3-medium": (120, 25), "p3-small": (60, 10)}
@@ -54,7 +54,7 @@ def larkfield_records():
 
 
 def read_pages(path):
-    """The text of each page of a PDF, as (page number, text) pairs. The same as projects/3/documents.py."""
+    """The text of each page of a PDF, as (page number, text) pairs. The same as projects/project-3-policy-assistant-learner-version/documents.py."""
     from pypdf import PdfReader
     pages = []
     for number, page in enumerate(PdfReader(str(path)).pages, start=1):
@@ -65,7 +65,7 @@ def read_pages(path):
 
 
 def project3_records(cuts=PROJECT3_CUTS):
-    """The two guides in projects/3/documents, cut each of the three ways."""
+    """The two guides in projects/project-3-policy-assistant-learner-version/documents, cut each of the three ways."""
     listed = json.loads((PROJECT3 / "documents.json").read_text(encoding="utf-8"))
     titles = {entry["file"]: entry["title"] for entry in listed}
     records = []
